@@ -12,7 +12,8 @@
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
             <fragment start="OEBPS/Text/_0050_testo_03.xhtml#point(/1/4/170/1:224)" end="OEBPS/Text/_0050_testo_03.xhtml#point(/1/4/172/1:1)" progress="0.270833">
-                <text>la povertà, se accompagnata dalla frugalità, può trasformarsi in una forma di ricchezza.</text>
+                <text>la povertà, se accompagnata dalla frugalità, può trasformarsi in una forma di ricchezza.
+			 [</text>
             </fragment>
         </target>
     </annotation>
@@ -85,7 +86,8 @@
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
             <fragment start="OEBPS/Text/_0050_testo_03.xhtml#point(/1/4/154/1:285)" end="OEBPS/Text/_0050_testo_03.xhtml#point(/1/4/156/1:1)" progress="0.260417">
-                <text>È più sopportabile, l’ho detto, e più facile il non acquistare che il perdere; per questo motivo, coloro che la fortuna non ha mai degnato d’uno sguardo, li vedrai più sereni di coloro che essa ha tradito.</text>
+                <text>È più sopportabile, l’ho detto, e più facile il non acquistare che il perdere; per questo motivo, coloro che la fortuna non ha mai degnato d’uno sguardo, li vedrai più sereni di coloro che essa ha tradito.
+			 [</text>
             </fragment>
         </target>
     </annotation>
@@ -136,7 +138,7 @@
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
             <fragment start="OEBPS/Text/_0050_testo_05.xhtml#point(/1/4/4/1:515)" end="OEBPS/Text/_0050_testo_05.xhtml#point(/1/4/4/1:557)" progress="0.4375">
-                <text>La vita è breve, l’arte è lunga.</text>
+                <text>«La vita è breve, l’arte è lunga.» [</text>
             </fragment>
         </target>
     </annotation>
@@ -220,7 +222,10 @@
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
             <fragment start="OEBPS/Text/_0050_testo_07.xhtml#point(/1/4/84/1:727)" end="OEBPS/Text/_0050_testo_07.xhtml#point(/1/4/86/1/1:5)" progress="0.770833">
-                <text>il sommo bene è l’armonia interiore; dove c’è accordo e unità, debbono esserci le virtù, dove c’è disaccordo, ci sono i vizi.</text>
+                <text>il sommo bene è l’armonia interiore; dove c’è accordo e unità, debbono esserci le virtù, dove c’è disaccordo, ci sono i vizi.
+			
+			
+			 9. LA</text>
             </fragment>
         </target>
     </annotation>

@@ -1,0 +1,333 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>urn:uuid:5BEB296D-E55F-4041-9E8C-BF56109D45D2</dc:identifier>
+        <dc:title>The Mom Test: how to talk to customers and learn if your business is a good idea when everybody is lying to you</dc:title>
+        <dc:creator>Rob Fitzpatrick</dc:creator>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:9bf7899a-c1f6-4f8b-a25f-6648f6c09d82</dc:identifier>
+        <dc:date>2025-12-10T22:28:23Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body5.xhtml#point(/1/4/175:1)" end="OPS/body5.xhtml#point(/1/4/180/7:0)" progress="0.126126">
+                <text>The Mom Test:
+ 
+ 
+  Talk about their life instead of your idea
+  Ask about specifics in the past instead of generics or opinions about the future
+  Talk less and listen more</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1a031c41-748c-41b4-ade5-70fab0f70d72</dc:identifier>
+        <dc:date>2025-12-10T22:31:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body7.xhtml#point(/1/4/25:1)" end="OPS/body7.xhtml#point(/1/4/28:0)" progress="0.144144">
+                <text>Rule of thumb: Anything involving the future is an over-optimistic lie.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:4da89aed-5f6a-49c2-a755-39282ef82dde</dc:identifier>
+        <dc:date>2025-12-10T22:31:02Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body7.xhtml#point(/1/4/11:1)" end="OPS/body7.xhtml#point(/1/4/13:0)" progress="0.144144">
+                <text>Rule of thumb: Opinions are worthless.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8a0616c7-d686-41b9-9338-93ea1f78459f</dc:identifier>
+        <dc:date>2025-12-10T22:33:26Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body7.xhtml#point(/1/4/50/1:20)" end="OPS/body7.xhtml#point(/1/4/55:0)" progress="0.153153">
+                <text>The value comes from understanding why they want these features. You don’t want to just collect feature requests. You aren’t building the product by committee. But the motivations and constraints behind those requests are critical.
+ 
+ Rule of thumb: People know what their problems are, but they don’t know how to solve those problems.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:961ed6be-5a85-480b-b3a3-057f22f19ba2</dc:identifier>
+        <dc:date>2026-02-07T22:09:59Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body10.xhtml#point(/1/4/406/1:65)" end="OPS/body10.xhtml#point(/1/4/406/2/1:0)" progress="0.261261">
+                <text>Startups are about focusing and executing on a single, scalable idea rather than jumping on every good one which crosses your desk.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c01887fe-6980-4a32-845b-d2fa72efd9e3</dc:identifier>
+        <dc:date>2026-02-07T22:19:28Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body10.xhtml#point(/1/4/607:1)" end="OPS/body10.xhtml#point(/1/4/610:0)" progress="0.306306">
+                <text>You can’t learn anything useful unless you’re willing to spend a few minutes shutting up (even if you have something really smart to say).
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f8f8d619-e93b-4494-bd01-0e974ef955da</dc:identifier>
+        <dc:date>2026-02-07T22:20:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body10.xhtml#point(/1/4/616/1:84)" end="OPS/body10.xhtml#point(/1/4/620/1:141)" progress="0.306306">
+                <text>they’ll mention how important security is, and you’ll want to cut in and tell them you’ve thought about all that already. This is also a mistake.
+ 
+ In both cases, the listener was about to give you a privileged glimpse into their mental model of the world. Losing that learning is a shame.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:61d17e96-b3bf-4312-a44f-a639c1b45e2d</dc:identifier>
+        <dc:date>2026-02-07T22:20:59Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body10.xhtml#point(/1/4/624/1/1:15)" end="OPS/body10.xhtml#point(/1/5:0)" progress="0.306306">
+                <text>The more you’re talking, the worse you’re doing.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a41ecfbe-f72b-4e54-b595-3cfa6eb77b65</dc:identifier>
+        <dc:date>2026-02-07T22:24:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/62/1:19)" end="OPS/body11.xhtml#point(/1/4/63:0)" progress="0.324324">
+                <text>if you have $50k and spend $5k to learn you’re running down a dead end, that’s awesome. You can use the rest to find a viable path to your goal.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b9553851-287d-4554-8aa2-f669f68cbdaf</dc:identifier>
+        <dc:date>2026-02-07T22:23:19Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/40/1:119)" end="OPS/body11.xhtml#point(/1/4/42:0)" progress="0.315315">
+                <text>for unpleasant tasks, you should imagine what you would have someone else do if you were delegating it. Then do that. 
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3a96b833-4ccb-413d-bbe6-1fd4251bd210</dc:identifier>
+        <dc:date>2026-02-07T22:23:35Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/48/1/1:15)" end="OPS/body11.xhtml#point(/1/4/49:0)" progress="0.315315">
+                <text>You should be terrified of at least one of the questions you’re asking in every conversation.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:08babc82-7c4b-4540-b869-fd240417dd10</dc:identifier>
+        <dc:date>2026-02-08T21:57:37Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/81:1)" end="OPS/body11.xhtml#point(/1/4/86/1:56)" progress="0.324324">
+                <text>Some of the most informative (and thus best) responses you can get are along the lines of, “Umm, I’m not so sure about that” and &quot;That's pretty neat.&quot; Both are lukewarm responses which tell you they don’t care.
+ 
+ In this context, “best” means learning, not selling.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:825b7374-27b6-415f-b860-83182f814a91</dc:identifier>
+        <dc:date>2026-02-08T21:56:44Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/69:1)" end="OPS/body11.xhtml#point(/1/4/78/2/1:0)" progress="0.324324">
+                <text>We go through the futile process of asking for opinions and fish for compliments because we crave approval. We want to believe that the support and sign-off of someone we respect means our venture will succeed. But really, that person’s opinion doesn’t matter. They have no idea if the business is going to work. Only the market knows. 
+ 
+ You’re searching for the truth, not trying to be right. And you want to do it as quickly and cheaply as possible. Learning that your beliefs are wrong is frustrating, but it’s progress. It’s bringing you ever closer to the truth of a real problem and a good market.
+ 
+ The worst thing you can do is ignore the bad news while searching for some tiny grain of validation to celebrate. You want the truth, not a gold star.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c1bdb20c-47b0-44ce-bac6-a89fe1e5fa29</dc:identifier>
+        <dc:date>2026-02-08T21:59:05Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/111:1)" end="OPS/body11.xhtml#point(/1/4/113:0)" progress="0.333333">
+                <text>Most people have lots of problems which they don’t actually care enough about to fix, but which they’ll happily tell you the details of if you ask them. Before you have solid evidence that you’re fixing a meaningful problem for your customer segment, you can really mess yourself up by zooming in too quickly.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:40b3f59f-9236-4a3a-ab11-27b9b5edd647</dc:identifier>
+        <dc:date>2026-02-07T22:24:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body11.xhtml#point(/1/4/66/1:11)" end="OPS/body11.xhtml#point(/1/4/68:0)" progress="0.324324">
+                <text>if you have an exciting idea for a new product and go talk to a couple customers who don’t actually care about it, then that’s a great result. You just saved yourself however much time and money it would have cost to try building and selling it. 
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3141a442-46c8-475e-a0b8-cd21c6f0204d</dc:identifier>
+        <dc:date>2026-02-08T22:19:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body14.xhtml#point(/1/4/7:1)" end="OPS/body14.xhtml#point(/1/4/9:0)" progress="0.468468">
+                <text>It only takes 5 minutes to learn whether a problem exists and is important. Learning how someone currently achieves a certain goal or solves a problem is also quick.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1dc72e5c-beec-4f34-85cb-67b4415e3b81</dc:identifier>
+        <dc:date>2026-02-09T07:38:58Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body15.xhtml#point(/1/4/95:1)" end="OPS/body15.xhtml#point(/1/4/97:0)" progress="0.513514">
+                <text>Commitment can be cash, but doesn’t have to be. Think of it in terms of currency—what are they giving up for you? A compliment costs them nothing, so it’s worth nothing and carries no data. The major currencies are time, reputation risk, and cash.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:244e71ba-fb51-4821-86e3-f6af9ff6545d</dc:identifier>
+        <dc:date>2026-02-08T22:25:54Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body15.xhtml#point(/1/4/61:1)" end="OPS/body15.xhtml#point(/1/4/62/1:210)" progress="0.504505">
+                <text>It took me years to learn that there’s no such thing as a meeting which just &quot;went well&quot;. Every meeting either succeeds or fails. You've lost the meeting when you leave with a compliment or a stalling tactic.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:6a5d689e-ff96-436f-9344-71a6ec0a8fbf</dc:identifier>
+        <dc:date>2026-02-09T07:38:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body15.xhtml#point(/1/4/85:1)" end="OPS/body15.xhtml#point(/1/4/91:0)" progress="0.513514">
+                <text>Commitment is important. It tells us whether people are actually telling the truth. The more they give us, the more we can trust what they say. 
+ 
+ Rule of thumb: If you don’t know what happens next after a product or sales meeting, the meeting was pointless.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:427a1709-4335-473e-8757-90258dc5571f</dc:identifier>
+        <dc:date>2026-02-09T07:40:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body15.xhtml#point(/1/4/127:1)" end="OPS/body15.xhtml#point(/1/4/129:0)" progress="0.522523">
+                <text>Just like compliments aren’t data when you’re trying to learn about a problem, they also aren’t progress when you’re trying to validate a product. Hearing a compliment can still be useful though—it’s a warning flag that the person you’re talking to is trying to get rid of you.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:139c14c2-ba6e-40ba-949c-e9f81bba8726</dc:identifier>
+        <dc:date>2026-02-12T08:31:36Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body21.xhtml#point(/1/4/248/1:13)" end="OPS/body21.xhtml#point(/1/4/249:0)" progress="0.675676">
+                <text>Can I get your opinion on what we're doing?&quot; sets expectations of neediness and that you want compliments or approval.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:603a229f-de42-410f-b780-54cf9513a721</dc:identifier>
+        <dc:date>2026-02-12T08:34:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body21.xhtml#point(/1/4/307:1)" end="OPS/body21.xhtml#point(/1/4/308/1:73)" progress="0.684685">
+                <text>People like to help entrepreneurs. But they also hate wasting their time.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5042fa61-9ec8-46c4-aee4-a53db459336f</dc:identifier>
+        <dc:date>2026-02-12T08:40:07Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body24.xhtml#point(/1/4/11:1)" end="OPS/body24.xhtml#point(/1/4/12/2/1:0)" progress="0.738739">
+                <text>The UX community (who knows their customer conversation!) says you should keep talking to people until you stop hearing new information.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8360c1e8-7bc0-458e-8c8b-13aab537c475</dc:identifier>
+        <dc:date>2026-02-24T07:35:02Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body25.xhtml#point(/1/4/208/2:1)" end="OPS/body25.xhtml#point(/1/4/209:0)" progress="0.801802">
+                <text>Good customer segments are a who-where pair. If you don’t know where to go to find your customers, keep slicing your segment into smaller pieces until you do.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7be28a46-b601-417d-a8bd-f4a1b8454799</dc:identifier>
+        <dc:date>2026-02-24T07:35:06Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body25.xhtml#point(/1/4/204/1:130)" end="OPS/body25.xhtml#point(/1/4/206:0)" progress="0.801802">
+                <text>who also and meets the three big criteria of being reachable, profitable, and personally rewarding.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:24f4c53e-665c-4724-9209-d5c6d20ef2db</dc:identifier>
+        <dc:date>2026-02-24T07:29:46Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body25.xhtml#point(/1/4/146/1:3)" end="OPS/body25.xhtml#point(/1/4/146/3:0)" progress="0.783784">
+                <text>Within this group, which type of this person would want it most?</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b8025348-47f1-4f2d-b491-2fa04478d6f7</dc:identifier>
+        <dc:date>2026-02-24T07:36:35Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body25.xhtml#point(/1/4/239:1)" end="OPS/body25.xhtml#point(/1/4/241:0)" progress="0.810811">
+                <text>Don't just talk to the most senior or important people you can find. You want to talk to people who are representative of your customers, not ones who sound impressive on your status report. When I was building interactive advertising products, I spent lots of time talking to guys in suits and very little (well, none) talking to the teenagers we were assuming would enjoy using our products. Telling my board that I had successfully talked to ten children that week just didn’t seem like the most important thing I could be doing. In retrospect, it clearly was.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f82911dd-e2b6-4f80-a87b-40ea78bacd6b</dc:identifier>
+        <dc:date>2026-02-24T07:42:16Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body26.xhtml#point(/1/4/65:1)" end="OPS/body26.xhtml#point(/1/4/66/1:377)" progress="0.828829">
+                <text>It’s easier to guide the conversation and stay on track if you have an existing set of beliefs that you’re updating. Spend up to an hour writing down your best guesses about what the person you’re about to talk to cares about and wants. You’ll probably be wrong, but it’s easier to keep the discussion on track and hit important points if you’ve created a skeleton.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7fabeb41-6367-443f-ba92-52d063ff1ac8</dc:identifier>
+        <dc:date>2026-02-27T22:10:55Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body28.xhtml#point(/1/4/226/2:1)" end="OPS/body28.xhtml#point(/1/4/227:0)" progress="0.918919">
+                <text>Go build your dang company already.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:fd178251-2d18-4cc6-824a-b79bb1e75e2d</dc:identifier>
+        <dc:date>2026-02-27T22:12:26Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OPS/body29.xhtml#point(/1/4/53:1)" end="OPS/body29.xhtml#point(/1/4/56:0)" progress="0.927928">
+                <text>In ancient times it was prophesied that whoever undid the convoluted Gordian Knot would rule the land. Coming across the knot, Alexander drew his sword and with a single stroke, cut the knot in half. The knot was undone and he became “the Great”.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

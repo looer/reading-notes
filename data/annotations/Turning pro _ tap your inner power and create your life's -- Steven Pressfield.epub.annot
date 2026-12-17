@@ -1,0 +1,251 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>6110f065-6038-4a99-8683-2e79505c3ecd</dc:identifier>
+        <dc:title>Turning Pro</dc:title>
+        <dc:creator>Steven Pressfield</dc:creator>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:e08542b8-54d4-4ffb-9306-10866c5afe84</dc:identifier>
+        <dc:date>2025-11-09T23:14:09Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_011.html#point(/1/4/30:1)" end="index_split_011.html#point(/1/4/32:0)" progress="0.133333">
+                <text>Ambition, I have come to believe, is the most primal and sacred fundament of our being. To feel ambition and to act upon it is to embrace the unique calling of our souls. Not to act upon that ambition is to turn our backs on ourselves and on the reason for our existence.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8c2222d5-9579-45c2-bd90-8c52b8c7f238</dc:identifier>
+        <dc:date>2025-11-10T07:56:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_022.html#point(/1/4/29/1:466)" end="index_split_022.html#point(/1/4/34:0)" progress="0.251852">
+                <text>We were amateurs living in the past or dreaming of the future, while failing utterly to do the work necessary to progress in the present.
+ When you turn pro, your life gets very simple.
+ The Zen monk, the artist, the entrepreneur often lead lives so plain they’re practically invisible. Miyamoto Musashi’s dojo was smaller than my living room. Things became superfluous for him. In the end he didn’t even need a sword.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b4de6b14-c386-4ed5-8157-5332cd8ab572</dc:identifier>
+        <dc:date>2025-11-10T07:59:06Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_022.html#point(/1/4/34:1)" end="index_split_022.html#point(/1/4/35/1:111)" progress="0.251852">
+                <text>The amateur is an egotist. He takes the material of his personal pain and uses it to draw attention to himself.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c8913d30-0dea-48b3-ae3f-edb0d3ca11a9</dc:identifier>
+        <dc:date>2025-11-10T07:59:18Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_022.html#point(/1/4/36:1)" end="index_split_022.html#point(/1/4/37/1:143)" progress="0.259259">
+                <text>The artist and the professional, on the other hand, have turned a corner in their minds. They have succeeded in stepping back from themselves. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:90599fb9-7c49-49f3-b4dd-d616e24c65d5</dc:identifier>
+        <dc:date>2025-11-10T07:59:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_022.html#point(/1/4/40:1)" end="index_split_022.html#point(/1/4/42:0)" progress="0.259259">
+                <text>Turning pro is an act of self-abnegation. Not Self with a capital-S, but little-s self. Ego. Distraction. Displacement. Addiction.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f858bf9e-5787-43dc-94c6-c2d0d7c3c43b</dc:identifier>
+        <dc:date>2025-11-10T08:05:14Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_026.html#point(/1/4/8:1)" end="index_split_026.html#point(/1/4/11:0)" progress="0.288889">
+                <text>Addictions and shadow careers are messages in a bottle from our unconscious. Our Self, in the Jungian sense, is trying to get our attention, to have an intervention with us.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3dd2ec36-33e5-44e1-85f0-4f1fc643d0ae</dc:identifier>
+        <dc:date>2025-11-10T08:29:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_029.html#point(/1/4/6:1)" end="index_split_029.html#point(/1/4/16:0)" progress="0.333333">
+                <text>The repetitive nature of the shadow life and of addiction is what makes both so tedious. No traction is ever gained. No progress is made. We’re stuck in the same endlessly-repeating loop.
+ That’s what makes addiction like hell.
+ All addictions share, among others, two primary qualities.
+ 1. They embody repetition without progress.
+ 2. They produce incapacity as a payoff.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ac06220a-c481-483c-aa60-a28d7964b859</dc:identifier>
+        <dc:date>2025-11-10T08:33:40Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_033.html#point(/1/4/3/1:2)" end="index_split_033.html#point(/1/4/6:0)" progress="0.37037">
+                <text>
+ Resistance hates two qualities above all others: concentration and depth. Why? Because when we work with focus and we work deep, we succeed.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:87759934-00b5-4271-a33f-64804c1a6338</dc:identifier>
+        <dc:date>2025-11-10T23:15:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_045.html#point(/1/4/4:1)" end="index_split_045.html#point(/1/4/12:0)" progress="0.466667">
+                <text>The amateur identifies with his own ego. He believes he is “himself.” That’s why he’s terrified.
+ The amateur is a narcissist. He views the world hierarchically. He continuously rates himself in relation to others, becoming self-inflated if his fortunes rise, and desperately anxious if his star should fall.
+ The amateur sees himself as the hero, not only of his own movie, but of the movies of others. He insists (in his mind, if nowhere else) that others share this view.
+ The amateur competes with others and believes that he cannot rise unless a competitor falls.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:cefe41bc-8800-4415-88b0-9999427248db</dc:identifier>
+        <dc:date>2025-11-10T23:19:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_046.html#point(/1/4/5/2:140)" end="index_split_046.html#point(/1/4/11:0)" progress="0.474074">
+                <text>The amateur allows his worth and identity to be defined by others.
+ The amateur craves third-party validation.
+ The amateur is tyrannized by his imagined conception of what is expected of him.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0aaf4445-168c-458f-9840-c08224697d64</dc:identifier>
+        <dc:date>2025-11-11T08:26:02Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_047.html#point(/1/4/3/1:2)" end="index_split_047.html#point(/1/4/8:0)" progress="0.481481">
+                <text>
+ Paradoxically, the amateur’s self-inflation prevents him from acting. He takes himself and the consequences of his actions so seriously that he paralyzes himself. The amateur fears, above all else, becoming (and being seen and judged as) himself.
+ Becoming himself means being different from others and thus, possibly, violating the expectations of the tribe, without whose acceptance and approval, he believes, he cannot survive.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:511ce409-24ef-404b-81db-3587b29e62af</dc:identifier>
+        <dc:date>2025-11-11T08:32:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_056.html#point(/1/4/8:1)" end="index_split_056.html#point(/1/4/12:0)" progress="0.548148">
+                <text>Exile, failure, and banishment can be good things sometimes, because they force us to act from our own center and not from someone else’s.
+ I applaud your story of how you hit bottom, because at the bottom there’s no one there but yourself.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:91104b10-2a91-4cde-97ad-3f840f4121bf</dc:identifier>
+        <dc:date>2025-11-11T08:33:59Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_057.html#point(/1/4/4:1)" end="index_split_057.html#point(/1/4/10:0)" progress="0.555556">
+                <text>The force that can save the amateur is awareness, particularly self-awareness. But the amateur understands, however dimly, that if she truly achieved this knowledge, she would be compelled to act upon it.
+ To act upon this self-awareness would mean defining herself, i.e., differentiating herself from the tribe and thus making herself vulnerable to rejection, expulsion, and all the other fears that self-definition elicits.
+ Fear of self-definition is what keeps an amateur an amateur and what keeps an addict an addict.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2597e95d-afc8-42a9-a1d1-990d5dd607e8</dc:identifier>
+        <dc:date>2025-11-11T08:34:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_058.html#point(/1/4/6:1)" end="index_split_058.html#point(/1/4/17:0)" progress="0.562963">
+                <text>Here’s the truth: the tribe doesn’t give a shit.
+ There is no tribe.
+ That gang or posse that we imagine is sustaining us by the bonds we share is in fact a conglomeration of individuals who are just as fucked up as we are and just as terrified. Each individual is so caught up in his own bullshit that he doesn’t have two seconds to worry about yours or mine, or to reject or diminish us because of it.
+ When we truly understand that the tribe doesn’t give a damn, we’re free. There is no tribe, and there never was.
+ Our lives are entirely up to us.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f3ede283-2c94-4769-83f9-28be800ff056</dc:identifier>
+        <dc:date>2025-11-12T08:11:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_080.html#point(/1/4/11/1:18)" end="index_split_080.html#point(/1/4/12:0)" progress="0.755556">
+                <text>when we project a quality or virtue onto another human being, we ourselves almost always already possess that quality, but we’re afraid to embrace (and to live) that truth.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1b12861d-9adb-486a-aad6-19a31f699455</dc:identifier>
+        <dc:date>2025-11-12T08:14:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_081.html#point(/1/4/12:1)" end="index_split_081.html#point(/1/4/16:0)" progress="0.762963">
+                <text>The amateur hoards his knowledge and his reinforcement. He believes that if he shares what he possesses with others, he will lose it.
+ The professional is happy to teach. He will gladly lend a hand or deliver a swift kick. But there’s a caveat.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3eff1922-edac-4256-9977-bc38e076f695</dc:identifier>
+        <dc:date>2025-11-13T08:17:28Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_082.html#point(/1/4/12:1)" end="index_split_082.html#point(/1/4/15:0)" progress="0.777778">
+                <text>The monk glimpses the face of God not by scaling a peak in the Himalayas, but by sitting still in silence.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:edbc2f7c-1569-45af-a9d0-23ce2ba11500</dc:identifier>
+        <dc:date>2025-11-13T08:22:57Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_085.html#point(/1/4/6:1)" end="index_split_085.html#point(/1/4/8:0)" progress="0.814815">
+                <text>To “have a practice” in yoga, say, or tai chi, or calligraphy, is to follow a rigorous, prescribed regimen with the intention of elevating the mind and the spirit to a higher level.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:02fc502c-4592-4509-afa3-317ed47bee13</dc:identifier>
+        <dc:date>2025-11-13T08:28:30Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_095.html#point(/1/4/24:1)" end="index_split_095.html#point(/1/4/27:0)" progress="0.888889">
+                <text>The best pages I’ve ever written are pages I can’t remember writing.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:53394bcd-0693-4872-8b06-3d26997c02a7</dc:identifier>
+        <dc:date>2025-11-13T08:28:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_095.html#point(/1/4/10:1)" end="index_split_095.html#point(/1/4/19:0)" progress="0.888889">
+                <text>That place that we write from (or paint from or compose from or innovate from) is far deeper than our petty personal egos. That place is beyond intellect. It is deeper than rational thought.
+ It is instinct.
+ It is intuition.
+ It is imagination.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ab34eaa0-b9af-4256-86cd-ce0f24acc50c</dc:identifier>
+        <dc:date>2025-11-13T08:30:34Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_097.html#point(/1/4/21/1:19)" end="index_split_097.html#point(/1/4/24:0)" progress="0.911111">
+                <text>We’re in this for the long haul.
+ Our work is a practice. One bad day is nothing to us. Ten bad days are nothing.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

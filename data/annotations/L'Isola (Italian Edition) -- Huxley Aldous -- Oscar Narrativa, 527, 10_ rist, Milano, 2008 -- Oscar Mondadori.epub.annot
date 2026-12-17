@@ -1,0 +1,20 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>0918368F-E64F-43FA-82FD-BBF5BA729435</dc:identifier>
+        <dc:title>L'isola</dc:title>
+        <dc:creator>Aldous Huxley</dc:creator>
+        <dc:description>Naufragato sulle coste inaccessibili dell’immaginaria isola di Pala, un viaggiatore del nostro tempo fa conoscenza con una cultura che si avvicina alla perfezione. Gli abitanti dell’isola, infatti, quasi completamente esclusi da ogni contatto con l’esterno, hanno tentato di realizzare un progetto di società ideale, basata sul superamento di ogni complesso, sull’ampliamento della consapevolezza e sulla fusione armonica con la natura. Ma anche questa moderna, solare Utopia è destinata a venire travolta dalla barbara violenza della “civiltà” moderna. Scritto nel periodo in cui l’autore stava realizzando esperimenti con la mescalina, L’isola, nel suo duplice aspetto di romanzo e di saggio, si presenta come una lucida e stimolante realtà possibile, in netta contrapposizione al precedente romanzo di Huxley, Il mondo nuovo, nel quale il futuro era invece rappresentato nella sua drammatica conflittualità tra dilemmi sociali ed esistenziali.</dc:description>
+        <dc:language>it</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:7e2274dc-64b9-4f71-8b37-398f9eef96ea</dc:identifier>
+        <dc:date>2026-10-18T17:53:58Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/text/content0005.xhtml#point(/1/4/118/1:47)" end="OEBPS/text/content0005.xhtml#point(/1/4/119:0)" progress="0.110738">
+                <text>Galleggiando come un candido uccello sull’acqua. Galleggiando su un gran fiume di vita… un fiume grande, liscio, silenzioso che scorre così immobile, così immobile, da farti pensare che sia addormentato. Un fiume addormentato. Ma scorre irresistibile.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

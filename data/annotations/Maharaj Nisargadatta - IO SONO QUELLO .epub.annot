@@ -19,16 +19,6 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:61ed826a-1cc1-4af2-8254-6114b85ae5d2</dc:identifier>
-        <dc:date>2025-08-13T08:28:48Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="index_split_000.html#point(/1/4/108/1:125)" end="index_split_000.html#point(/1/4/108/1:350)" progress="0.010989">
-                <text>Che cosa fa così diverso l'attuale? Ovviamente, la mia presenza. Sono reale perché sono sempre &quot;ora&quot;, e ciò che è con me nel presente partecipa della mia realtà. Il passato è nella memoria, il futuro nell'immaginazione.</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
         <dc:identifier>urn:uuid:37d99b63-9813-453e-8754-3001ff9b145f</dc:identifier>
         <dc:date>2025-08-13T08:28:39Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -39,12 +29,12 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:f64e1a1c-d152-410c-88dd-c0168616ae09</dc:identifier>
-        <dc:date>2025-08-16T14:01:25Z</dc:date>
+        <dc:identifier>urn:uuid:61ed826a-1cc1-4af2-8254-6114b85ae5d2</dc:identifier>
+        <dc:date>2025-08-13T08:28:48Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="index_split_000.html#point(/1/4/642/2:35)" end="index_split_000.html#point(/1/4/642/2:151)" progress="0.043956">
-                <text>tu sei la pura consapevolezza che illumina la coscienza, e il suo infinito appagamento. Perciò vivi in conformità.</text>
+            <fragment start="index_split_000.html#point(/1/4/108/1:125)" end="index_split_000.html#point(/1/4/108/1:350)" progress="0.010989">
+                <text>Che cosa fa così diverso l'attuale? Ovviamente, la mia presenza. Sono reale perché sono sempre &quot;ora&quot;, e ciò che è con me nel presente partecipa della mia realtà. Il passato è nella memoria, il futuro nell'immaginazione.</text>
             </fragment>
         </target>
     </annotation>
@@ -92,6 +82,16 @@
         </target>
     </annotation>
     <annotation>
+        <dc:identifier>urn:uuid:f64e1a1c-d152-410c-88dd-c0168616ae09</dc:identifier>
+        <dc:date>2025-08-16T14:01:25Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/642/2:35)" end="index_split_000.html#point(/1/4/642/2:151)" progress="0.043956">
+                <text>tu sei la pura consapevolezza che illumina la coscienza, e il suo infinito appagamento. Perciò vivi in conformità.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
         <dc:identifier>urn:uuid:c31b85d0-d146-437e-a00a-1842fa4c4eca</dc:identifier>
         <dc:date>2025-08-17T09:43:09Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -134,26 +134,6 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:44733f5c-4d15-4efa-ba39-42d36dd7dff6</dc:identifier>
-        <dc:date>2025-09-15T17:52:56Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="index_split_000.html#point(/1/4/1678/1:4)" end="index_split_000.html#point(/1/4/1678/1:251)" progress="0.104396">
-                <text>La persona non è mai il soggetto. Tu la vedi, ma non sei la persona. Sei il Supremo, che in un dato punto del tempo e dello spazio appare come il testimone, e fa da ponte tra la pura consapevolezza del Sé e la coscienza multiforme della persona.</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
-        <dc:identifier>urn:uuid:d7e69b29-679a-4727-9546-61abacb82d1e</dc:identifier>
-        <dc:date>2025-09-15T17:53:47Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="index_split_000.html#point(/1/4/1690/1:41)" end="index_split_000.html#point(/1/4/1690/1:183)" progress="0.104396">
-                <text>! Quando capisci che qualunque cosa ti compaia davanti non è te, né puoi dire &quot;io sono&quot;, sei libero da tutte le &quot;persone&quot; e le loro pretese.</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
         <dc:identifier>urn:uuid:8e0f748a-a101-414a-abb0-938eecec9355</dc:identifier>
         <dc:date>2025-09-15T17:56:50Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -161,6 +141,26 @@
             <fragment start="index_split_000.html#point(/1/4/1694/1:4)" end="index_split_000.html#point(/1/4/1697:0)" progress="0.107143">
                 <text>La fonte della coscienza non può essere un oggetto della coscienza. Per 
  conoscere la fonte, bisogna essere la fonte. Quando capisci che non sei la persona ma il testimone, puro e calmo, e che la consapevolezza intemerata è il tuo vero essere, tu sei l'essere. Esso è la fonte, l'Inesauribile Possibilità. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8a3d841c-bce1-4af0-a782-86835457d510</dc:identifier>
+        <dc:date>2025-09-15T17:58:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/1746/1:12)" end="index_split_000.html#point(/1/4/1746/1:134)" progress="0.107143">
+                <text>Il Supremo è subito raggiunto, perché è il tuo vero essere. Basta arrestare il pensiero e non desiderare altri che Lui.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:44733f5c-4d15-4efa-ba39-42d36dd7dff6</dc:identifier>
+        <dc:date>2025-09-15T17:52:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/1678/1:4)" end="index_split_000.html#point(/1/4/1678/1:251)" progress="0.104396">
+                <text>La persona non è mai il soggetto. Tu la vedi, ma non sei la persona. Sei il Supremo, che in un dato punto del tempo e dello spazio appare come il testimone, e fa da ponte tra la pura consapevolezza del Sé e la coscienza multiforme della persona.</text>
             </fragment>
         </target>
     </annotation>
@@ -175,12 +175,155 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:8a3d841c-bce1-4af0-a782-86835457d510</dc:identifier>
-        <dc:date>2025-09-15T17:58:56Z</dc:date>
+        <dc:identifier>urn:uuid:d7e69b29-679a-4727-9546-61abacb82d1e</dc:identifier>
+        <dc:date>2025-09-15T17:53:47Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="index_split_000.html#point(/1/4/1746/1:12)" end="index_split_000.html#point(/1/4/1746/1:134)" progress="0.107143">
-                <text>Il Supremo è subito raggiunto, perché è il tuo vero essere. Basta arrestare il pensiero e non desiderare altri che Lui.</text>
+            <fragment start="index_split_000.html#point(/1/4/1690/1:41)" end="index_split_000.html#point(/1/4/1690/1:183)" progress="0.104396">
+                <text>! Quando capisci che qualunque cosa ti compaia davanti non è te, né puoi dire &quot;io sono&quot;, sei libero da tutte le &quot;persone&quot; e le loro pretese.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:564ef710-5472-4dab-b72a-9ed5345c7b2b</dc:identifier>
+        <dc:date>2026-02-01T21:13:07Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/2351:1)" end="index_split_000.html#point(/1/4/2362/1:239)" progress="0.151099">
+                <text>I.: Come si elimina questo senso di separazione? 
+ M.: Se concentri la mente sull'&quot;io sono&quot;, sull'essere che è te, l'&quot;io-sono-questo&quot; si dissolve, e lascia il posto all'&quot;io-sono-solo-il-testimone&quot;, che a sua volta confluisce nell'&quot;io-sono-tutto&quot;. A quel punto, tutto diventa l'uno: e l'uno, te - non separato da me 
+ -. Abbandona l'idea di un &quot;io&quot; separato, e vedrai che non si porrà più la domanda su 
+ &quot;chi fa l'esperienza&quot;. 
+ I.: Questo è ciò che provate voi; come posso farlo mio? 
+ M.: Parli della mia esperienza come se fosse diversa dalla tua, perché ritieni che siamo separati. Ma non lo siamo. A un livello più profondo, la mia esperienza è la tua. Scava dentro di te e lo vedrai. Va' nella direzione dell'&quot;io sono</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:37480032-7858-4049-b5e4-76f39826fba9</dc:identifier>
+        <dc:date>2026-02-01T21:21:20Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/2492/1:4)" end="index_split_000.html#point(/1/4/2492/1:129)" progress="0.162088">
+                <text>Sii consapevole di ciò che sei, e sarai coscientemente felice. Se non lo sei, è perché volgi la mente su ciò che non sei.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:81a35f9e-ffc8-406e-ab8f-5d8245e9784b</dc:identifier>
+        <dc:date>2026-02-01T21:25:59Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/2564/1:212)" end="index_split_000.html#point(/1/4/2570/1:123)" progress="0.167582">
+                <text>
+ M.: Una vita vissuta meditativamente, in piena consapevolezza, è di per sé un nisarga yoga. 
+ I.: Che significa il connubio della vita con la mente? 
+ M.: Vivere in una consapevolezza spontanea, con un profondo interesse alla propria vita, in modo meditativo e senza sforzo.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b0f4a9dc-2643-4e6a-80cb-970e35c55adf</dc:identifier>
+        <dc:date>2026-02-04T20:17:27Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/2798/1:21)" end="index_split_000.html#point(/1/4/2798/1:219)" progress="0.184066">
+                <text>Talvolta sento che non sono la mente né il corpo, ma un unico occhio spalancato. E se scendo in profondità, questa sensazione si espande a tutto ciò che vedo, e il mondo e io diventiamo tutt'uno.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:6300abfb-7d63-499a-9631-07d49cc8400b</dc:identifier>
+        <dc:date>2026-02-04T20:23:10Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/2938/1:257)" end="index_split_000.html#point(/1/4/2938/1:296)" progress="0.18956">
+                <text>Vivere è l'unico scopo dell'esistenza.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:dd947ed0-d8c5-4fd0-8fb8-b9ea0ca4372a</dc:identifier>
+        <dc:date>2026-02-04T20:31:01Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/3051:1)" end="index_split_000.html#point(/1/4/3059:0)" progress="0.200549">
+                <text>I.: Il sognare dipende dal pensare? 
+ M.: È tutto un gioco d'idee. Nello stato di non-ideazione (nirvikalpa samadhi), non c'è percezione. L'idea di fondo è &quot;io sono&quot;. Essa scuote lo stato di pura coscienza, ed è seguita da innumerevoli sensazioni e percezioni, sentimenti e idee che nella loro totalità costituiscono Dio e il suo mondo. L'&quot;io sono&quot; resta il testimonio, ma tutto accade per volontà di Dio. 
+ I.: Perché non per la mia? 
+ M.: Di nuovo ti dividi in Dio e testimone. I due sono tutt'uno. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8c714c0c-e9bc-495f-9187-9007565ad48c</dc:identifier>
+        <dc:date>2026-02-04T20:36:00Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_000.html#point(/1/4/3144/1:4)" end="index_split_000.html#point(/1/4/3146/1:197)" progress="0.206044">
+                <text>Non c'è nel mondo altro disordine che quello fomentato dalla tua mente. È opera tua, nel senso che s'impernia sulla falsa idea di essere diverso e separato dagli altri. 
+ Non lo sei. Sei la sconfinata potenzialità, l'inesauribile possibilità. Poiché sei, tutto può essere. L'universo è solo una parziale manifestazione della tua illimitata capacità di diventare.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b78580a7-02ac-4c1c-81aa-1dab71e86d60</dc:identifier>
+        <dc:date>2026-02-04T20:36:57Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/5:1)" end="index_split_001.html#point(/1/4/6/1:325)" progress="0.208791">
+                <text>Essere vivi non è la condizione ultima; c'è qualcosa al di là, molto più esaltante, che non è né l'essere né il non-essere. È uno stato di pura consapevolezza, oltre i confini dello spazio e del tempo. Quando cessi di credere di essere il tuo corpo-mente, la morte perde la sua terribilità, diventa parte della vita.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:01592e52-cbf2-4fc3-9ed2-fa59c1cd3138</dc:identifier>
+        <dc:date>2026-02-04T20:39:00Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/36/1:4)" end="index_split_001.html#point(/1/4/36/1:242)" progress="0.208791">
+                <text>La disuguaglianza è solo in te. Vediti come sei, e vedrai il mondo com'è: un blocco compatto di realtà, indivisibile, indescrivibile. Il tuo potere creativo proietta su di esso un'immagine, e tutte le domande riguardano quell'immagine.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d34fa769-3930-401e-9824-d8b4d541b6b9</dc:identifier>
+        <dc:date>2026-05-25T07:04:58Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/324/1:4)" end="index_split_001.html#point(/1/4/324/1:432)" progress="0.228022">
+                <text>Non puoi ragionare di un inizio della coscienza. Le idee stesse di inizio e di tempo appartengono alla coscienza. Per parlare sensatamente dell'inizio di qualcosa, devi portene fuori. Ma non appena ne sei fuori, ti accorgi che quella cosa non c'è e non c'è mai stata. C'è solo la realtà, in cui nessuna &quot;cosa&quot; ha essere in sé. Come le onde sono inconcepibili senza l'oceano, così tutta l'esistenza è radicata nell'essere.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5589ba47-2290-475a-84d6-9afeba89ec23</dc:identifier>
+        <dc:date>2026-05-25T07:14:37Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/378/1:150)" end="index_split_001.html#point(/1/4/378/1:254)" progress="0.230769">
+                <text>Indaga su ciò che è permanente nel transitorio, reale nell'irreale. Questa è la disciplina (sadhana).</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e4e894ea-0c9e-40f0-bb41-de33dc4ab1ed</dc:identifier>
+        <dc:date>2026-05-25T07:24:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/482/1:274)" end="index_split_001.html#point(/1/4/484/1:92)" progress="0.239011">
+                <text>Non appena conosci il tuo essere, non temi più. La morte dà libertà e potere. Per essere nel mondo, devi morire al mondo. Allora l'universo è tuo, diventa il tuo corpo, un'espressione e uno strumento. La felicità di essere 
+ assolutamente libero è indescrivibile. D'altra parte, chi teme la libertà non può morire.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1e731bf0-5a09-43fc-b568-dbead0189edd</dc:identifier>
+        <dc:date>2026-05-25T07:25:30Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="index_split_001.html#point(/1/4/504/1:333)" end="index_split_001.html#point(/1/4/504/1:448)" progress="0.239011">
+                <text>Non volere, non fare: ecco la vera creatività! Osservare il mondo nel suo sorgere e tramontare, è una meraviglia!</text>
             </fragment>
         </target>
     </annotation>

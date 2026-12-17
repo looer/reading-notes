@@ -1,0 +1,22 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>9780399563980</dc:identifier>
+        <dc:title>The Awakened Family</dc:title>
+        <dc:creator>Shefali Tsabary, Ph.D.</dc:creator>
+        <dc:description>&lt;b&gt;&lt;b&gt;&lt;b&gt;&quot;Parents . . . you will be wowed and awed by [Dr. Shefali].&quot; &amp;#8212;Oprah Winfrey&lt;br&gt;&lt;b&gt;A&lt;b&gt;s seen on Oprah's SuperSoul Sunday,&lt;/b&gt;&lt;/b&gt;&lt;/b&gt; a radically transformative plan that shows parents how to raise children to be their best, truest selves, &lt;b&gt;&lt;b&gt;from the &lt;i&gt;New York Times&lt;/i&gt; bestselling author of &lt;i&gt;The Conscious Parent&lt;/i&gt;&lt;/b&gt;&lt;/b&gt;&lt;/b&gt;&lt;br&gt;&lt;/b&gt;&lt;br&gt;What if...?&lt;br&gt; What if I told you that you can put an end to all of your parenting struggles? &lt;br&gt; That you can learn to parent without fear or anxiety?&lt;br&gt; That you can end conflict with your children?&lt;br&gt; That you can create close and connected relationships within your family?&lt;br&gt; ...Would you accept this invitation to a revolution in parenting? &lt;br&gt;We all have the capacity to raise children who are highly resilient and emotionally connected. However, many of us are unable to because we are blinded by modern misconceptions of parenting and our own inner limitations. In &lt;i&gt;The Awakened Family&lt;/i&gt;, I show you how you can...</dc:description>
+        <dc:language>en-US</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:6cd70f7d-18d6-44a5-8df4-02c37bb535e0</dc:identifier>
+        <dc:date>2026-03-23T21:06:32Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/05_Dedication.xhtml#point(/1/4/2/3:4)" end="OEBPS/xhtml/05_Dedication.xhtml#point(/1/4/2/9:0)" progress="0.0193548">
+                <text>This book is dedicated to the children we are blessed to call our own.
+			 Inspired by our love for them, we are offered the invaluable opportunity to awaken ourselves, and thereby liberate humanity.
+			 This book holds the vision that every child will stay planted in their true self, for this is their birthright.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

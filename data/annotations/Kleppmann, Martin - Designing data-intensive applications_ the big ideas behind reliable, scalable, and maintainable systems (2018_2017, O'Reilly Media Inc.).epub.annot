@@ -1,0 +1,23 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>1001864</dc:identifier>
+        <dc:title>Designing Data-Intensive Applications</dc:title>
+        <dc:creator>Kleppmann, Martin</dc:creator>
+        <dc:description>9781491903117</dc:description>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:47b31f7a-576e-4c37-87f5-3d8aab2d2220</dc:identifier>
+        <dc:date>2025-11-06T22:08:55Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/preface01.html#point(/1/2/1/1/10/2:97)" end="OEBPS/preface01.html#point(/1/2/1/1/11:1)" progress="0.00951087">
+                <text>. We call an application data-intensive if data is its primary
+challenge—the quantity of data, the complexity of data, or the speed at which it is changing—as
+opposed to compute-intensive, where CPU cycles are the bottleneck.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

@@ -1,0 +1,52 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>9781501111129</dc:identifier>
+        <dc:title>Grit</dc:title>
+        <dc:creator>Angela Duckworth</dc:creator>
+        <dc:description>In this must-read book for anyone striving to succeed, pioneering psychologist Angela Duckworth shows parents, students, educators, athletes, and business people&amp;#8212;both seasoned and new&amp;#8212;that the secret to outstanding achievement is not talent but a special blend of passion and persistence she calls &quot;grit.&quot;&lt;BR&gt;Drawing on her own powerful story as the daughter of a scientist who frequently noted her lack of &quot;genius,&quot; Duckworth, now a celebrated researcher and professor, describes her early eye-opening stints in teaching, business consulting, and neuroscience, which led to the hypothesis that what really drives success is not &quot;genius&quot; but a unique combination of passion and long-term perseverance.&lt;BR&gt; &lt;BR&gt;In &lt;i&gt;Grit&lt;/i&gt;, she takes readers into the field to visit cadets struggling through their first days at West Point, teachers working in some of the toughest schools, and young finalists in the National Spelling Bee. She also mines fascinating insights from history and...</dc:description>
+        <dc:language>En</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:88664135-d067-4173-8c09-ee8a84e2a5d3</dc:identifier>
+        <dc:date>2025-10-08T19:40:44Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch01.html#point(/1/4/60/1:233)" end="ops/xhtml/ch01.html#point(/1/4/60/1:302)" progress="0.0564784">
+                <text>And yet, in a very real sense, they were satisfied being unsatisfied.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e8ad0202-dd7c-412c-9a8f-e924ea91fa66</dc:identifier>
+        <dc:date>2025-10-08T19:40:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch01.html#point(/1/4/58/3:44)" end="ops/xhtml/ch01.html#point(/1/4/58/3:293)" progress="0.0531561">
+                <text>This one guy, he wasn’t actually the best writer at the beginning. I mean, we used to read his stories and have a laugh because the writing was so, you know, clumsy and melodramatic. But he got better and better, and last year he won a Guggenheim.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f1d8fb73-4f68-423f-82bd-fe33954ad832</dc:identifier>
+        <dc:date>2025-10-08T19:40:27Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch01.html#point(/1/4/58/3:344)" end="ops/xhtml/ch01.html#point(/1/4/60:0)" progress="0.0531561">
+                <text>She’s never satisfied. You’d think she would be, by now, but she’s her own harshest critic.” The highly accomplished were paragons of perseverance.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:443c5618-1a4e-41a7-8d6d-18ba038edf25</dc:identifier>
+        <dc:date>2025-10-12T13:26:44Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch03.html#point(/1/4/18/3:95)" end="ops/xhtml/ch03.html#point(/1/4/20:0)" progress="0.13289">
+                <text>the most dazzling human achievements are, in fact, the aggregate of countless individual elements, each of which is, in a sense, ordinary.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

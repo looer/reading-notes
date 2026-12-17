@@ -716,6 +716,16 @@
         </target>
     </annotation>
     <annotation>
+        <dc:identifier>urn:uuid:049f6381-b475-4995-a1f5-1eb82e45e475</dc:identifier>
+        <dc:date>2025-04-12T07:22:35Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0040.html#point(/1/4/2/36/1:84)" end="text/part0040.html#point(/1/4/2/36/1:210)" progress="0.363372">
+                <text>Truly imagine a life in which you could not see things. In which all that exists is how you feel and how you make others feel.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
         <dc:identifier>urn:uuid:18ab3443-d9fd-462f-9735-0e1af643cda0</dc:identifier>
         <dc:date>2025-04-08T01:13:12Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -727,12 +737,12 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:83b1af23-6f07-4cb5-ba16-4c70719d15e8</dc:identifier>
-        <dc:date>2025-04-08T01:14:01Z</dc:date>
+        <dc:identifier>urn:uuid:ae1aaf0d-7f84-41ef-a360-fdb8d627073a</dc:identifier>
+        <dc:date>2025-04-12T07:19:16Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="text/part0040.html#point(/1/4/2/16/1:357)" end="text/part0040.html#point(/1/4/2/17:0)" progress="0.357558">
-                <text>The first step is realizing that the “people” you worry about don’t really exist.</text>
+            <fragment start="text/part0040.html#point(/1/4/2/15:3)" end="text/part0040.html#point(/1/4/2/17:0)" progress="0.357558">
+                <text>	 Identify the “people” you always think are judging you. You know how people always say that? “People are judging me.” “I’m worried about what people will think.” Most of the time, those “people” are a faceless crowd that only exist in your mind. In other words, they’re you, projected outward. It’s what you’re judging yourself for. The first step is realizing that the “people” you worry about don’t really exist.</text>
             </fragment>
         </target>
     </annotation>
@@ -744,6 +754,119 @@
             <fragment start="text/part0040.html#point(/1/4/2/18/1:355)" end="text/part0040.html#point(/1/4/2/20/1:3)" progress="0.357558">
                 <text>. We’re jealous of the successful writer not because we also want to be lauded, but because we know we’re not doing the work to get there.
 			 Don</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ea9eb884-4fa2-4d1a-99f6-2f8476640b2a</dc:identifier>
+        <dc:date>2025-04-12T07:25:01Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0042.html#point(/1/4/2/6/13:5)" end="text/part0042.html#point(/1/4/2/6/15:0)" progress="0.372093">
+                <text>There are two mindsets people tend to have: explorer or settler. Our society has a “settler” mindset, our end goals are “finalizing” (home, marriage, career, etc.) in a world that was made for evolution, in selves that do nothing but grow and expand and change. People with “explorer” mindsets are able to actually enjoy what they have and experience it fully because they are inherently unattached.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5b5237b1-a319-4ab6-95fa-5fdec77d142d</dc:identifier>
+        <dc:date>2025-04-12T07:29:18Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0043.html#point(/1/4/2/23:4)" end="text/part0043.html#point(/1/4/2/25:0)" progress="0.377907">
+                <text>To live consciously is to not be controlled by your subconscious biases and desires. Your “shadow selves,” as they’re called, are out in the light. You understand what’s going on around you, and you can make informed choices based on that inherent understanding.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:587c45e5-f06e-4580-9e31-4d361ee87435</dc:identifier>
+        <dc:date>2025-04-12T07:26:08Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0043.html#point(/1/4/2/8/1:36)" end="text/part0043.html#point(/1/4/2/8/1:217)" progress="0.375">
+                <text>self-esteem is what really gives us a feeling of well-being. It’s the very inherent sense that everything’s going to be all right, because we are capable of making it all right.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a0e4ed9e-a567-48a3-bffc-3d9b1da0bc18</dc:identifier>
+        <dc:date>2025-04-12T07:30:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0043.html#point(/1/4/2/37:4)" end="text/part0043.html#point(/1/4/2/41:0)" progress="0.380814">
+                <text>Living purposefully.
+			 You live mindfully and intentionally. You recognize that your “purpose” is just to be where you are, doing whatever you’re doing. In this, you infuse your days with a sense of purposefulness, as it is something you choose, not wait to find or have created for you.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:4f6e3f94-c8ae-4ef8-8311-656b7e80d995</dc:identifier>
+        <dc:date>2025-04-12T07:26:31Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0043.html#point(/1/4/2/8/1:379)" end="text/part0043.html#point(/1/4/2/8/3:6)" progress="0.375">
+                <text>feeling of agency—that if everything were to fall apart, we could find a way to put things back together again.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e923365f-567b-453b-9ddb-407098d5e736</dc:identifier>
+        <dc:date>2025-04-12T07:27:30Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0043.html#point(/1/4/2/15:4)" end="text/part0043.html#point(/1/4/2/16/3:10)" progress="0.375">
+                <text>He says that the two fundamental elements self-esteem boils down to are self-efficacy, which is “a sense of basic confidence in the face of life’s challenges,” and self-respect, “a sense of being worthy of happiness.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:38c3d8ec-0201-42f0-8986-2c45efe40fd1</dc:identifier>
+        <dc:date>2025-04-12T14:32:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0045.html#point(/1/4/2/13:4)" end="text/part0045.html#point(/1/4/2/19:0)" progress="0.392442">
+                <text>The best things will not make sense—not initially, at least.
+			 Love is not logical. Grace and joy and beauty rarely are, either. That doesn’t mean you cannot use logic to work with them, just that to fully see them, you need to use a different point of understanding.
+			 All things in their purest state are confusingly, singularly standing. They are magical because they are mysterious. They have unknown origins and palpable endings and there is nothing to do but to live them and to see.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:573cb6d2-2835-4427-a0f4-38a92aa46f72</dc:identifier>
+        <dc:date>2025-04-19T22:28:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0045.html#point(/1/4/2/27:4)" end="text/part0045.html#point(/1/4/2/29:0)" progress="0.395349">
+                <text>Sometimes the point is to experience not knowing and confusion. What is born of your uncertainty is sometimes more important than not having been certain in the first place.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:4f267b2a-b7bd-47a9-af30-ee03f8f01a47</dc:identifier>
+        <dc:date>2025-04-19T22:34:49Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0046.html#point(/1/4/2/8/30/2/1:120)" end="text/part0046.html#point(/1/4/2/8/31:0)" progress="0.406977">
+                <text>Understand that addiction is a disconnection from yourself, and a disconnection from yourself is born of something present that you (think) you can’t face.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a7acf7fb-7db4-4759-8fa3-f3fe33b4beea</dc:identifier>
+        <dc:date>2025-04-20T23:18:46Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0046.html#point(/1/4/2/8/35:5)" end="text/part0046.html#point(/1/4/2/8/36/2/1:512)" progress="0.409884">
+                <text>Write down what you hate about other people. This is what you need to change about yourself/your life (but are resisting too much to actually do something about). Know that it’s often not a surface level issue: You don’t hate your annoying neighbor because she always bothers you for lunch and you secretly bother other people for lunch, you hate her because she acts as though she’s desperate for love and you feel that way too but avoid it because you think it’s embarrassing. This is a cheat sheet to seeing what’s actually wrong in your life. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d67f2207-f345-435f-99d2-93222a4b8bdc</dc:identifier>
+        <dc:date>2025-04-20T23:20:25Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0047.html#point(/1/4/2/5:4)" end="text/part0047.html#point(/1/4/2/6/1:384)" progress="0.412791">
+                <text>Anxiety is usually bred out of inaction. We were born to actualize our potential, not just analyze it. Binge thinking is what happens when introspection becomes a means of avoiding a problem. Critically evaluating your life is supposed to facilitate living it, not the other way around. Here, all the things that happen when you let your life exist more in your brain than in reality.</text>
             </fragment>
         </target>
     </annotation>

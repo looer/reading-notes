@@ -70,12 +70,12 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:68e6f493-92c6-492f-b90e-71568856db3e</dc:identifier>
-        <dc:date>2025-01-26T01:06:25Z</dc:date>
+        <dc:identifier>urn:uuid:538d8389-d67d-4b43-afc7-012acbbc4a2e</dc:identifier>
+        <dc:date>2025-09-28T04:46:44Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="OEBPS/chapter03.html#point(/1/4/94/1:442)" end="OEBPS/chapter03.html#point(/1/4/94/1:573)" progress="0.29078">
-                <text>That was bringing the rhinoceros. Holding the thought of what should have or could have happened was trying to mend the broken fan.</text>
+            <fragment start="OEBPS/chapter03.html#point(/1/4/85:1)" end="OEBPS/chapter03.html#point(/1/4/86/3:131)" progress="0.283688">
+                <text>Can you remember a time when a situation stopped you in your tracks, not knowing what to do or say, your mind frozen by the rhinoceros of the apparently impossible, and while you stood there, another person simply acted and restored the flow of life? </text>
             </fragment>
         </target>
     </annotation>
@@ -87,6 +87,16 @@
             <fragment start="OEBPS/chapter03.html#point(/1/4/98/3:171)" end="OEBPS/chapter03.html#point(/1/4/100:0)" progress="0.297872">
                 <text>When disaster is here, and you want to be happy, the happiness has to happen here, the dancing and the music here, even while there is disaster. Where else would you find happiness?
 </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:68e6f493-92c6-492f-b90e-71568856db3e</dc:identifier>
+        <dc:date>2025-01-26T01:06:25Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter03.html#point(/1/4/94/1:442)" end="OEBPS/chapter03.html#point(/1/4/94/1:573)" progress="0.29078">
+                <text>That was bringing the rhinoceros. Holding the thought of what should have or could have happened was trying to mend the broken fan.</text>
             </fragment>
         </target>
     </annotation>
@@ -103,6 +113,16 @@
         </target>
     </annotation>
     <annotation>
+        <dc:identifier>urn:uuid:a70389a8-f059-4b42-8b4d-9e7ac1e38a67</dc:identifier>
+        <dc:date>2025-01-26T01:14:19Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter04.html#point(/1/4/32/3:75)" end="OEBPS/chapter04.html#point(/1/4/32/3:100)" progress="0.312057">
+                <text>whole point of a journey.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
         <dc:identifier>urn:uuid:672194cf-44d0-4c8b-ad0b-9722fafbb1cd</dc:identifier>
         <dc:date>2025-01-26T01:17:18Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -110,16 +130,6 @@
             <fragment start="OEBPS/chapter04.html#point(/1/4/42/1:3)" end="OEBPS/chapter04.html#point(/1/4/44/1:28)" progress="0.319149">
                 <text>What is the Way?”
  “Ordinary mind is the Way,</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
-        <dc:identifier>urn:uuid:a70389a8-f059-4b42-8b4d-9e7ac1e38a67</dc:identifier>
-        <dc:date>2025-01-26T01:14:19Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="OEBPS/chapter04.html#point(/1/4/32/3:75)" end="OEBPS/chapter04.html#point(/1/4/32/3:100)" progress="0.312057">
-                <text>whole point of a journey.</text>
             </fragment>
         </target>
     </annotation>
@@ -165,17 +175,6 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:6ac24a9f-97ce-4218-b0a2-8ed39de78136</dc:identifier>
-        <dc:date>2025-01-26T12:31:08Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="OEBPS/chapter07.html#point(/1/4/48/1:325)" end="OEBPS/chapter07.html#point(/1/4/50:0)" progress="0.489362">
-                <text>The beauty of common things shocks you, there is nothing boring about them. It is this experience that people talk about when they speak of enlightenment, or intimacy, or a profound change of heart. It’s a happy moment.
-</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
         <dc:identifier>urn:uuid:d6a19d9e-f269-4d97-908d-1f0653a55b80</dc:identifier>
         <dc:date>2025-01-26T12:38:15Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -197,22 +196,13 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:fba7942a-0f66-4e92-9917-7897f15bac82</dc:identifier>
-        <dc:date>2025-01-26T15:58:45Z</dc:date>
+        <dc:identifier>urn:uuid:6ac24a9f-97ce-4218-b0a2-8ed39de78136</dc:identifier>
+        <dc:date>2025-01-26T12:31:08Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="OEBPS/chapter08.html#point(/1/4/41:1)" end="OEBPS/chapter08.html#point(/1/4/42/1:120)" progress="0.51773">
-                <text>Usually people work hard to make things happen. Yet it might be that things happen by themselves, coming out of nowhere.</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
-        <dc:identifier>urn:uuid:1a71e4b8-7776-4d22-961c-1d16612ddf26</dc:identifier>
-        <dc:date>2025-01-26T15:58:59Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="OEBPS/chapter08.html#point(/1/4/32/5:69)" end="OEBPS/chapter08.html#point(/1/4/32/5:169)" progress="0.51773">
-                <text>What if you did check and found that nothing was wrong? Then you might go on a journey just for fun.</text>
+            <fragment start="OEBPS/chapter07.html#point(/1/4/48/1:325)" end="OEBPS/chapter07.html#point(/1/4/50:0)" progress="0.489362">
+                <text>The beauty of common things shocks you, there is nothing boring about them. It is this experience that people talk about when they speak of enlightenment, or intimacy, or a profound change of heart. It’s a happy moment.
+</text>
             </fragment>
         </target>
     </annotation>
@@ -238,6 +228,47 @@
         </target>
     </annotation>
     <annotation>
+        <dc:identifier>urn:uuid:fba7942a-0f66-4e92-9917-7897f15bac82</dc:identifier>
+        <dc:date>2025-01-26T15:58:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter08.html#point(/1/4/41:1)" end="OEBPS/chapter08.html#point(/1/4/42/1:120)" progress="0.51773">
+                <text>Usually people work hard to make things happen. Yet it might be that things happen by themselves, coming out of nowhere.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1a71e4b8-7776-4d22-961c-1d16612ddf26</dc:identifier>
+        <dc:date>2025-01-26T15:58:59Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter08.html#point(/1/4/32/5:69)" end="OEBPS/chapter08.html#point(/1/4/32/5:169)" progress="0.51773">
+                <text>What if you did check and found that nothing was wrong? Then you might go on a journey just for fun.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:bb77c401-c7b9-4add-bf57-cff6672b4260</dc:identifier>
+        <dc:date>2025-09-29T05:33:09Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter09.html#point(/1/4/80/3:150)" end="OEBPS/chapter09.html#point(/1/4/80/3:186)" progress="0.588652">
+                <text>“Anywhere else is too far away.”</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:6fd0d3b7-13af-4a61-82ad-4a60f28f5069</dc:identifier>
+        <dc:date>2025-10-03T06:25:23Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter11.html#point(/1/4/82/1:129)" end="OEBPS/chapter11.html#point(/1/4/84:0)" progress="0.680851">
+                <text>Even if you know nothing of your family and were raised in an orphanage, that is itself a noble ancestry that you share with many heroes and heroines. The result of having ancestors is you, along with your legends about how the world came to be.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
         <dc:identifier>urn:uuid:76ed33af-7163-47bd-8e1e-3c7612921048</dc:identifier>
         <dc:date>2025-01-28T03:45:15Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
@@ -255,27 +286,6 @@
         <target>
             <fragment start="OEBPS/chapter13.html#point(/1/4/36/5:89)" end="OEBPS/chapter13.html#point(/1/4/36/7:159)" progress="0.765957">
                 <text>: “Are you afraid of this happiness?”3 Happiness requires a certain surrender. You have to give up your idea of happiness in order to discover what happiness is. It’s like the child not thinking </text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
-        <dc:identifier>urn:uuid:c716787f-b6da-4bb3-a411-3f0bb843f14b</dc:identifier>
-        <dc:date>2025-01-29T22:04:12Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="OEBPS/chapter13.html#point(/1/4/94/1:228)" end="OEBPS/chapter13.html#point(/1/4/96:0)" progress="0.808511">
-                <text>Compassion has to start somewhere, and embracing your own life is itself the beginning of a change of heart. Some people do speak of a koan as a lover in their arms.
-</text>
-            </fragment>
-        </target>
-    </annotation>
-    <annotation>
-        <dc:identifier>urn:uuid:24d43947-9f8a-4fdf-a2f9-75caa62ca717</dc:identifier>
-        <dc:date>2025-01-29T22:13:27Z</dc:date>
-        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
-        <target>
-            <fragment start="OEBPS/chapter13.html#point(/1/4/104/1:255)" end="OEBPS/chapter13.html#point(/1/4/104/3:74)" progress="0.815603">
-                <text>Happiness is a great risk to your own sense of yourself. You have to forget who you are in order to be happy, or to do anything wholeheartedly.</text>
             </fragment>
         </target>
     </annotation>
@@ -302,12 +312,43 @@
         </target>
     </annotation>
     <annotation>
-        <dc:identifier>urn:uuid:afe53e9c-e2d2-4072-b68e-dac316c54d99</dc:identifier>
-        <dc:date>2025-01-30T03:49:43Z</dc:date>
+        <dc:identifier>urn:uuid:c716787f-b6da-4bb3-a411-3f0bb843f14b</dc:identifier>
+        <dc:date>2025-01-29T22:04:12Z</dc:date>
         <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
         <target>
-            <fragment start="OEBPS/chapter14.html#point(/1/4/64/1:231)" end="OEBPS/chapter14.html#point(/1/4/66:0)" progress="0.865248">
-                <text>What has changed is that he doesn’t torment himself with his thoughts. He has breakfast, goes to work, comes home, has dinner, plays with the children, reads a novel. He lives. He does not require the moment to be different in order to be happy. He is happy.
+            <fragment start="OEBPS/chapter13.html#point(/1/4/94/1:228)" end="OEBPS/chapter13.html#point(/1/4/96:0)" progress="0.808511">
+                <text>Compassion has to start somewhere, and embracing your own life is itself the beginning of a change of heart. Some people do speak of a koan as a lover in their arms.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:24d43947-9f8a-4fdf-a2f9-75caa62ca717</dc:identifier>
+        <dc:date>2025-01-29T22:13:27Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter13.html#point(/1/4/104/1:255)" end="OEBPS/chapter13.html#point(/1/4/104/3:74)" progress="0.815603">
+                <text>Happiness is a great risk to your own sense of yourself. You have to forget who you are in order to be happy, or to do anything wholeheartedly.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e5a54157-59eb-4f9b-82ef-ad3b284845f1</dc:identifier>
+        <dc:date>2025-10-03T06:46:18Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter13.html#point(/1/4/38/2:133)" end="OEBPS/chapter13.html#point(/1/4/38/2:227)" progress="0.765957">
+                <text>Happiness is a risk to the self you know, because it doesn’t require your familiar plotline.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7ccff0ed-85b9-49a9-a5f7-0aacce877eb6</dc:identifier>
+        <dc:date>2025-10-05T05:29:06Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter13.html#point(/1/4/120/1:709)" end="OEBPS/chapter13.html#point(/1/4/122:0)" progress="0.829787">
+                <text>And finally, when you are not afraid of your happiness, you don’t get in its way.
 </text>
             </fragment>
         </target>
@@ -319,6 +360,17 @@
         <target>
             <fragment start="OEBPS/chapter14.html#point(/1/4/72/1:125)" end="OEBPS/chapter14.html#point(/1/4/74:0)" progress="0.87234">
                 <text>Without your fictions, life has a simplicity that is full of beauty.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:afe53e9c-e2d2-4072-b68e-dac316c54d99</dc:identifier>
+        <dc:date>2025-01-30T03:49:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/chapter14.html#point(/1/4/64/1:231)" end="OEBPS/chapter14.html#point(/1/4/66:0)" progress="0.865248">
+                <text>What has changed is that he doesn’t torment himself with his thoughts. He has breakfast, goes to work, comes home, has dinner, plays with the children, reads a novel. He lives. He does not require the moment to be different in order to be happy. He is happy.
 </text>
             </fragment>
         </target>

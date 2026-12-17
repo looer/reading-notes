@@ -1,0 +1,72 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>B07H453KGH</dc:identifier>
+        <dc:title>Can't Hurt Me: Master Your Mind and Defy the Odds</dc:title>
+        <dc:creator>David Goggins</dc:creator>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:d81c7443-56d3-4910-9825-040715ecf14d</dc:identifier>
+        <dc:date>2026-07-31T17:51:05Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0007_split_000.html#point(/1/4/2/132/5:9)" end="text/part0007_split_000.html#point(/1/4/2/134/1:42)" progress="0.246377">
+                <text>How much longer would I wait, how many more years would I burn, wondering if there was some greater purpose out there waiting for me? I knew right then that if I didn’t make a stand and start walking the path of most resistance, I would end up in this mental hell forever.
+			 I didn’t go back inside that restaurant.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ecb3aa6d-7b5a-4cf4-ac6d-69a99699e7d3</dc:identifier>
+        <dc:date>2026-08-01T19:36:30Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0010_split_000.html#point(/1/4/2/179:4)" end="text/part0010_split_000.html#point(/1/4/2/180/1:189)" progress="0.514493">
+                <text>It’s funny, humans tend to hatch our most challenging goals and dreams, the ones that demand our greatest effort yet promise absolutely nothing, when we are tucked into our comfort zones.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3c921a9f-cdfd-4d78-b666-12ef2ecc2619</dc:identifier>
+        <dc:date>2026-08-01T20:00:33Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0011_split_000.html#point(/1/4/2/62/1:339)" end="text/part0011_split_000.html#point(/1/4/2/64/1:1)" progress="0.557971">
+                <text>. We settle as individuals, and we teach our children to settle for less than their best, and all of that ripples out, merges, and multiplies within our communities and society as a whole. We’re not talking some bad weekend in Vegas, no more cash at the ATM kind of loss either. In that moment, the cost of missing out on so much excellence in this eternally fucked-up world felt incalculable to me, and it still does. I haven’t stopped thinking about it since.
+			 *</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2d5d5a4c-9689-42e7-a86a-6867f605aefd</dc:identifier>
+        <dc:date>2026-08-01T20:18:09Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0011_split_000.html#point(/1/4/2/130/1:87)" end="text/part0011_split_000.html#point(/1/4/2/131:1)" progress="0.57971">
+                <text>Some criticize my level of passion, but I’m not down with the prevailing mentalities that tend to dominate American society these days; the ones that tell us to go with the flow or invite us to learn how to get more with less effort. Fuck that shortcut bullshit. The reason I embrace my own obsessions and demand and desire more of myself is because I’ve learned that it’s only when I push beyond pain and suffering, past my perceived limitations, that I’m capable of accomplishing more, physically and mentally—in endurance races but also in life as a whole.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:57d499c5-d9c6-4131-8491-3c5288c6ee1a</dc:identifier>
+        <dc:date>2026-08-01T20:20:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0011_split_000.html#point(/1/4/2/143:3)" end="text/part0011_split_000.html#point(/1/4/2/144/1:406)" progress="0.583333">
+                <text>	 I know how it feels to be approaching an energetic dead end. I’ve been there too many times to count. I understand the temptation to sell short, but I also know that impulse is driven by your mind’s desire for comfort, and it’s not telling you the truth. It’s your identity trying to find sanctuary, not help you grow. It’s looking for status quo, not reaching for greatness or seeking wholeness.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:dc796b2c-582f-4b76-822b-614c565589ba</dc:identifier>
+        <dc:date>2026-08-05T08:10:03Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="text/part0015.html#point(/1/4/2/153:4)" end="text/part0015.html#point(/1/4/2/154/5:1)" progress="0.971014">
+                <text>We live in a world with a lot of insecure, jealous people. Some of them are our best friends. They are blood relatives. Failure terrifies them. So does our success. Because when we transcend what we once thought possible, push our limits, and become more, our light reflects off all the walls they’ve built up around them. Your light enables them to see the contours of their own prison, their own self-limitations.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

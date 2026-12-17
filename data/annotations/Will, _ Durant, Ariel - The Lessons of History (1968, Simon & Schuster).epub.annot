@@ -1,0 +1,41 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>9781439170199</dc:identifier>
+        <dc:title>The Lessons of History</dc:title>
+        <dc:creator>Will Durant</dc:creator>
+        <dc:description>&lt;p&gt;In this illuminating and thoughtful book, Will and Ariel Durant have succeeded in distilling for the reader the accumulated store of knowledge and experience from their four decades of work on the ten monumental volumes of &lt;i&gt;The Story of Civilization.&lt;/i&gt; The result is a survey of human history, full of dazzling insights into the nature of human experience, the evolution of civilization, the culture of man. With the completion of their life's work they look back and ask what history has to say about the nature, the conduct and the prospects of man, seeking in the great lives, the great ideas, the great events of the past for the meaning of man's long journey through war, conquest and creation &amp;#8212; and for the great themes that can help us to understand our own era.&lt;p&gt;To the Durants, history is &quot;not merely a warning reminder of man's follies and crimes, but also an encouraging remembrance of generative souls...a spacious country of the mind, wherein a thousand saints,...</dc:description>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:8271ab2b-7364-48ab-b244-308c573f8d41</dc:identifier>
+        <dc:date>2026-08-29T20:26:55Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch01.html#point(/1/4/10/1:537)" end="ops/xhtml/ch01.html#point(/1/5:0)" progress="0.0695652">
+                <text>. It is a precarious enterprise, and only a fool would try to compress a hundred centuries into a hundred pages of hazardous conclusions. We proceed.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:72329733-4539-4e31-bc1d-f720d2a063b9</dc:identifier>
+        <dc:date>2026-08-29T20:28:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch02.html#point(/1/4/4/1:598)" end="ops/xhtml/ch02.html#point(/1/4/5:0)" progress="0.0782609">
+                <text>Pascal: “When the universe has crushed him man will still be nobler than that which kills him, because he knows that he is dying, and of its victory the universe knows nothing.”7</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:13a6e2d6-9ebb-45c9-a2ed-d3bc155d1e43</dc:identifier>
+        <dc:date>2026-08-29T20:37:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="ops/xhtml/ch03.html#point(/1/4/7:1)" end="ops/xhtml/ch03.html#point(/1/4/8/1:208)" progress="0.113043">
+                <text>So the first biological lesson of history is that life is competition. Competition is not only the life of trade, it is the trade of life—peaceful when food abounds, violent when the mouths outrun the food.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

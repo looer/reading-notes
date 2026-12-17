@@ -1,0 +1,570 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>9791255942061</dc:identifier>
+        <dc:title>Nasci produci muori. Benvenuto nell’Allevamento. Manifesto della semplicità volontaria</dc:title>
+        <dc:creator>Francesco Narmenni</dc:creator>
+        <dc:description>La società moderna assomiglia sempre più a un grande allevamento di bestiame, dove il destino di ogni individuo sembra quello di essere sfruttato fino all’ultimo e poi sostituito.
+In questo “Allevamento di esseri umani” ogni persona viene ridotta a una semplice “risorsa” o “forza lavoro”, con il solo compito di alimentare il sistema attraverso una produzione continua e senza fine.
+Spezzare questo ciclo non è semplice: per farlo occorre diventare una Anomalia, ovvero avere il coraggio di pensare e agire fuori dagli schemi, sottraendosi ai meccanismi che intrappolano la maggioranza.
+Per sopravvivere, l’Allevamento necessita di una massa iper produttiva, obbediente e poco consapevole: cittadini che non mettano in discussione le regole imposte e che considerino “normale” un’esistenza scandita da nascita, produzione e morte. Le sue leggi e le sue convenzioni sociali sono studiate per rendere estremamente difficile ogni forma di emancipazione, ogni tentativo di vivere in maniera diversa dal modello dominante.
+La filosofia della Semplicità volontaria nasce proprio con questo intento: proporre un’alternativa concreta al paradigma dell’Allevamento, fornendo principi e strumenti per riprendere il controllo sulle nostre vite. Essa si articola in 7 grandi aree fondamentali dell’esistenza — Felicità, Relazioni, Denaro, Lavoro, Salute, Mente e Impatto — offrendo un percorso per vivere in maniera più libera, consapevole e sostenibile, fuori dalla gabbia invisibile che la società moderna ci impone.</dc:description>
+        <dc:language>ita</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:c569a280-6d42-45d7-b547-1062afd46cab</dc:identifier>
+        <dc:date>2026-04-30T06:34:26Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/322/3:34)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/322/7:0)" progress="0.39645">
+                <text>Nel 300 a.C. Zenone di Cizio27 spiegava: “La vera libertà non nasce dal soddisfare i desideri, ma dal dominarli”.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ce0e2f89-99fd-4545-8f03-0422eed014b4</dc:identifier>
+        <dc:date>2026-04-30T06:34:04Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/320/3:54)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/320/3:222)" progress="0.39645">
+                <text>piacere della rinuncia: mentre tutti continueranno a credere che lasciarsi andare alle tentazioni sia “godersi la vita”, tu trarrai godimento dall’esserne immune.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5bac13a4-b81b-4b58-9243-9019f712974c</dc:identifier>
+        <dc:date>2026-04-30T06:35:24Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/333:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/334/5:1)" progress="0.408284">
+                <text>Questo bisogno disperato di mostrarsi diversi da come si è realmente rivela la profonda fragilità che la maggior parte degli individui nasconde dentro; se hai bisogno che siano gli altri a dirti quanto vali, significa che non hai sufficiente coraggio per essere te stesso e infischiartene del giudizio. È pura e semplice mancanza di autostima.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:31d8e181-d8fa-4ff3-ab61-5f019cf9cf56</dc:identifier>
+        <dc:date>2026-04-30T06:44:15Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/342/1:162)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/343:0)" progress="0.414201">
+                <text> non hai bisogno di dimostrare nulla: tutto ciò che fai lo stai facendo per te. Marco Aurelio29 scriveva: “Se ti affligge qualcosa di esterno, non è la cosa in sé a turbarti, ma il giudizio che tu ne dai. Ed è in tuo potere cancellare questo giudizio subito”. Il giudizio non smetterà mai di esistere, ma smetterà di riguardarti.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5754394b-1cc9-4065-a8db-df23ec1be54a</dc:identifier>
+        <dc:date>2026-04-30T06:35:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/334/5:148)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/335:1)" progress="0.408284">
+                <text>Laozi diceva: “Se ti curi di ciò che gli altri pensano, sarai sempre loro prigioniero”.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:79001de7-6e53-42dd-bca3-86b37113e911</dc:identifier>
+        <dc:date>2026-05-01T06:59:48Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/469:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/470/7:1)" progress="0.467456">
+                <text>Un antico proverbio giapponese che fa parte dei Kotowaza36 recita: “Se hai fretta, prendi la strada più lunga”.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c7731243-9d4c-43f2-bab9-77b69f038183</dc:identifier>
+        <dc:date>2026-05-01T06:56:44Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/448/1:227)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/451:1)" progress="0.461538">
+                <text>L’Allevamento alimenta in noi l’idea che se non corriamo perdiamo tempo e opportunità e che una vita senza affanno non sia una vita piena.
+
+   Perché allora, nonostante corriamo ovunque, ci sentiamo sempre fermi nello stesso punto?
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a72c962f-263f-441c-b006-e40c62e39730</dc:identifier>
+        <dc:date>2026-05-01T07:07:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/519:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/521:1)" progress="0.497041">
+                <text>Se vuoi cambiare le cose, prima devi capirle.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:79b2c585-1f87-40c4-9316-96e9f96346dd</dc:identifier>
+        <dc:date>2026-05-01T07:06:49Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/515:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/517:0)" progress="0.497041">
+                <text>C’è più ribellione in un minestrone che ribolle sul fuoco, fatto con le verdure del tuo orto, a chilometro zero e senza l’uso di veleni, che in mille proteste di piazza.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c332b4a7-929f-4902-96b3-96dd536208d6</dc:identifier>
+        <dc:date>2026-05-01T07:06:38Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/514/3:156)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/514/3:421)" progress="0.497041">
+                <text>Vivere al minimo, desiderando il meno possibile, utilizzando poco denaro, diventando energeticamente autonomi, autoproducendo e investendo per generare rendite il più automatiche possibile e ben differenziate è la ricetta per “lasciar andare” l’Allevamento.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:acaec8ed-2ac9-4fa4-8a8c-3e919375d54f</dc:identifier>
+        <dc:date>2026-05-01T07:12:02Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/554/1:160)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/554/1:375)" progress="0.514793">
+                <text>Questa è la vera competizione: quella contro se stessi, nel superare i propri limiti e migliorarsi sempre. Per farlo non abbiamo bisogno che gli altri ci vedano e ci dicano quanto siamo bravi, forti e intelligenti.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:26782ec9-080f-4bb8-9d96-86b775563513</dc:identifier>
+        <dc:date>2026-05-01T07:10:52Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/543:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/546/1:261)" progress="0.502959">
+                <text>Dalla vetta non si sale ancora, si può solo scendere.
+
+   La felicità di chi ha vinto non solo dura poco, ma alza l’asticella delle aspettative e obbliga, d’ora in poi, a essere all’altezza di quanto appena conseguito. Per questo cercherà ancora di vincere e non sarà soddisfatto fino a quando non ce la farà.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:75ef1ff4-40bd-4904-b762-8e00aa50a746</dc:identifier>
+        <dc:date>2026-05-01T07:14:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/554/3:287)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/556/1/1:4)" progress="0.514793">
+                <text>Walter Bonatti:42 “Le grandi montagne hanno il valore degli uomini che le salgono, altrimenti non sarebbero altro che un cumulo di sassi”. Questo significa che non sono i traguardi in sé a essere importanti, ma la persona che diventi mentre li insegui.
+
+   L’</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a4feda9c-5834-401a-aff1-cb15b787b1ce</dc:identifier>
+        <dc:date>2026-05-01T10:49:25Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/577:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/579:0)" progress="0.526627">
+                <text>La Semplicità volontaria insegna a costruire la forza e la sicurezza di Diogene. La fama e il successo non devono essere ricercati; possono accadere come naturale conseguenza del proprio valore, ma non devono essere lo scopo. Se segui i tuoi valori e impari a misurare i tuoi risultati in termini assoluti, indipendentemente da ciò che fanno e dicono gli altri, sarai imperturbabile.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:111dc552-41d8-44a6-ae96-3918609a9446</dc:identifier>
+        <dc:date>2026-05-01T10:45:37Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/562/1:6)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/562/5:24)" progress="0.514793">
+                <text>nell’Allevamento l’ego cresce, ma rimane fragile, perché si nutre di processi che rafforzano soprattutto l’immagine esteriore di sé, non la sostanza.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c7529c78-7498-4eb0-8909-28fcd1b0b70b</dc:identifier>
+        <dc:date>2026-05-01T10:58:31Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/652/1:160)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/653:0)" progress="0.556213">
+                <text>. L’Allevamento ti incentiva a rimanere sicuro dentro confini comodi, ad aspettare all’infinito che qualcosa accada. Credimi: non succederà. Il futuro sarà tuo solo se ora te lo vai a prendere.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7a03c70d-93bf-438c-85f1-120b3cfc9b04</dc:identifier>
+        <dc:date>2026-05-01T11:01:00Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/667:3)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/669:1)" progress="0.56213">
+                <text>  “Qualunque cosa tu possa fare, o sognare di poter fare, cominciala. L’audacia ha in sé genio, potere e magia”.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:fe5acda7-a769-4384-91a5-e4acad3725e9</dc:identifier>
+        <dc:date>2026-05-01T11:02:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/671:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/672/1:185)" progress="0.56213">
+                <text>Ricordati che le idee rappresentano la mappa, non il territorio. È come avere la conoscenza di una destinazione senza muoversi: sapere dove vuoi arrivare non ti porta fisicamente lì. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:dea7fc0c-1b0d-43aa-9edb-3531c84e6e3e</dc:identifier>
+        <dc:date>2026-05-01T11:03:10Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/681:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/683:0)" progress="0.56213">
+                <text>Una scheggia che rifiuta di diventare ingranaggio.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7989155a-3b1f-4d6c-bca7-51221d12e562</dc:identifier>
+        <dc:date>2026-05-01T15:36:31Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/711:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/712/1:347)" progress="0.579882">
+                <text>Un segnale della tua efficienza è aver realizzato qualcosa che non è fine a se stesso, ma che diventa un nuovo punto di partenza per passare al livello successivo. Se stai studiando per un esame, l’efficienza non consiste nel superarlo, ma nell’usare quell’opportunità per creare un metodo di studio che ti faciliterà negli esami futuri.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:02b078dc-ee9a-4fd3-a7a4-ad7393fa20d0</dc:identifier>
+        <dc:date>2026-05-01T11:06:33Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/705:3)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/707:0)" progress="0.573964">
+                <text>  Per essere efficiente devi prima aver selezionato attentamente ciò che per te conta davvero. Dovresti averlo fatto quando hai deciso di “fare spazio”. Qui è facile cadere nella trappola del superuomo: credi di non avere bisogno di questo passaggio, di poter fare tutto, di riuscire a incarnare contemporaneamente la figura del bravo lavoratore, genitore, amante, amico e avere magari anche tempo per i tuoi progetti, hobby, riposo, viaggi, giochi, riflessioni… In realtà è molto probabile che tu non ce la stia facendo.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a8718f47-a7ae-4f16-aa9f-533ec8787e54</dc:identifier>
+        <dc:date>2026-05-02T07:41:32Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/793:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/794/5:26)" progress="0.621302">
+                <text>La più grave è certamente la gabbia mentale in cui ci confina, che ci priva di confidenza con il “capire”, prima, e con il “fare”, poi. Questa disabitudine al comprendere il funzionamento delle cose ci mantiene ignoranti</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:6c39ab1b-cf5a-4539-b0dc-3d03da0fe09f</dc:identifier>
+        <dc:date>2026-05-02T07:41:19Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/794/5:64)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/794/5:210)" progress="0.621302">
+                <text>Un cittadino che sa montare un mobile, installare un programma, leggere un contratto, spedire una mail senza intermediari è un cittadino libero. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7480dc94-efcc-47e2-bd2a-3325b3c497e1</dc:identifier>
+        <dc:date>2026-05-02T07:33:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/785:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/786/3:31)" progress="0.615385">
+                <text>La specializzazione estrema, verso cui ci spinge l’Allevamento, alimentando in noi l’idea che siamo solo il nostro impiego e che a quello dobbiamo limitarci, riduce le capacità individuali. Siamo così disabituati a tentare da essere certi che ciò che non ci compete sia territorio di altri</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0b081e81-6104-45bd-a085-99971e2676fc</dc:identifier>
+        <dc:date>2026-05-02T07:33:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/790/1:82)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/791:1)" progress="0.621302">
+                <text>Seneca54 diceva: “Non è perché le cose sono difficili che non osiamo, è perché non osiamo che sono difficili”.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1b17eb43-f622-4c3d-ba83-b99edc076169</dc:identifier>
+        <dc:date>2026-05-03T21:49:55Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/908/3:75)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/908/3:421)" progress="0.668639">
+                <text>L’Allevamento vuole che percepiamo la società solo come quella dei “consumi”, ma esistono molteplici forme di partecipazione altrettanto necessarie. Sto parlando dell’educazione, della condivisione, del volontariato, del sostegno alle comunità locali o, semplicemente, della buona pratica di non pesare sul sistema con debiti e sprechi.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e66f09ec-d83b-421e-807e-783e74c7aca1</dc:identifier>
+        <dc:date>2026-05-03T21:54:19Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/949:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/950/1:228)" progress="0.686391">
+                <text>Ecco che il lusso silenzioso consiste nella libertà dai condizionamenti: è la consapevolezza di non dover dimostrare nulla a nessuno, anche se si possiede. È vivere in una casa semplice pur potendo permettersene una lussuosa.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:44a7bac0-46e7-4d2f-8ab8-36819f008e3f</dc:identifier>
+        <dc:date>2026-05-03T21:58:08Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/986/5:437)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/988/1:7)" progress="0.698225">
+                <text>un investimento è un buon modo di impiegare il denaro solo se è pensato in funzione di un traguardo. Non deve essere fine a se stesso; altrimenti ritorniamo al martello: accumulare per poi ritrovarsi i più ricchi… del cimitero.
+
+   Quindi,</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0fae7a53-03ee-4308-93a0-0a3c178b80a0</dc:identifier>
+        <dc:date>2026-05-04T11:28:24Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1094/1:205)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1094/3:41)" progress="0.751479">
+                <text>. L’Allevamento esercita una continua pressione su chi sospende la produzione, facendolo sentire in colpa</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:bf7ad6fb-8380-464b-ac99-878a7b1c4598</dc:identifier>
+        <dc:date>2026-05-04T21:14:28Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1137:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1139:0)" progress="0.769231">
+                <text>Quindi, rispettare la natura non significa salvarla – non ha nessun bisogno di esserlo – ma salvare noi stessi dall’estinzione.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:cdbe5ca3-075a-4e12-9200-a67cd4389a01</dc:identifier>
+        <dc:date>2026-05-04T21:21:54Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1198/1:490)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1199:0)" progress="0.798817">
+                <text>Il fastidio nasce dal fatto che quell’immagine mette in discussione l’efficacia delle proprie scelte: “Io corro, fatico, mi affanno per poi riposarmi… e tu lo fai già, senza neanche alzarti”. L’irritazione quindi si trasforma in giudizio, cioè cercare di screditare l’altro per non mettersi in discussione. È un segno di debolezza, perché chi è davvero sicuro della propria strada non ha bisogno di disprezzare chi ne ha scelto una diversa.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:9573012a-4170-4d36-96ca-1a2fe0830315</dc:identifier>
+        <dc:date>2026-05-04T21:23:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1200/1:311)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1200/1:450)" progress="0.804734">
+                <text>Si tratta di una dinamica perfetta perché l’Allevamento ha bisogno che la massa sia unita nella produttività, ma distante negli ideali.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2162cc44-88f2-4698-91a5-5abd13ca7027</dc:identifier>
+        <dc:date>2026-05-04T21:23:36Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1201:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1202/3:244)" progress="0.804734">
+                <text>Anche lo studio è certamente qualcosa di importante e prezioso, ma non può certo sostituire l’esperienza. Azioni improduttive come una passeggiata in campagna o nel bosco sono momenti fondamentali, dove la mente si riordina, fissa i concetti e vede le cose per ciò che sono. Ne abbiamo già parlato: troppi input sono pericolosi, costituiscono un indottrinamento che non lasciano il tempo alla riflessione, al pensiero critico.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:053f3c81-d520-4a04-8aea-f62c623d29db</dc:identifier>
+        <dc:date>2026-05-04T21:23:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1203:3)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1204/1:101)" progress="0.804734">
+                <text>  L’ozio, dunque, non è ignoranza né pigrizia. È apertura, osservazione, disponibilità al mondo. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2e6e5cb7-0e67-4cbc-8c38-c9d74e604545</dc:identifier>
+        <dc:date>2026-05-04T21:24:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1205:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1207:1)" progress="0.804734">
+                <text>Nella Semplicità volontaria consideriamo il tempo libero non come un lusso, ma come uno spazio di crescita. Non è una perdita, ma una necessità.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:19a5b618-9f4c-43ab-810c-821353c4ade0</dc:identifier>
+        <dc:date>2026-05-04T21:24:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1209:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1210/4/1:62)" progress="0.804734">
+                <text>Seneca, nelle Lettere a Lucilio, scriveva: “Pensa a quanto tempo non sei stato: sarà lo stesso dopo di te</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0050c36b-a3fe-4bea-a965-a29174065f6e</dc:identifier>
+        <dc:date>2026-05-04T21:25:41Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1216/1:596)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1216/1:676)" progress="0.810651">
+                <text>In totale hai un’ottantina di estati, autunni, inverni e primavere, poi basta.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:096e39a4-ee53-45ea-ac49-1de9bb1130a0</dc:identifier>
+        <dc:date>2026-05-04T21:25:57Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1216/1:55)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1216/1:349)" progress="0.810651">
+                <text>sei troppo occupato per riflettere su quanto sia prezioso il tuo tempo-di-vita e vai avanti sprecandolo. Agendo così, però, una volta morto ciò che avrai fatto avrà ben poca importanza. Avrai vissuto un’esistenza mediocre, uguale a quella di molti altri, e semplicemente sarai sostituito.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:002d3f72-1b23-416a-885d-d4bc1b4ed6a1</dc:identifier>
+        <dc:date>2026-05-04T21:27:58Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1227:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1233:0)" progress="0.816568">
+                <text>Ciò che ti frena è soprattutto l’incertezza, la paura di sbagliare, peggiorare le cose e finir male, ma la cosa peggiore che ti può capitare è morire e, guarda un po’, capiterà lo stesso. Il vero rischio non lo corri cambiando, ma non facendo nulla.
+
+   Il rischio vero è quello di non iniziare mai a vivere.
+
+   Tutte le paure che ti tengono bloccato sono generate dall’Allevamento, che ogni giorno ti sommerge di notizie negative. Attraverso il bombardamento mediatico hai l’impressione costante di vivere in tempi difficili, circondato da disgrazie, miseria e guerre. Allora pensi di essere fortunato, che sia meglio tenerti stretto quello che hai, non rischiare o aspettare tempi migliori. Ma il momento giusto non arriva mai: il mondo sembra sempre un inferno e intanto la vita passa.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c364bbfe-0dc8-486f-8961-07a4a33ebca5</dc:identifier>
+        <dc:date>2026-05-04T21:28:39Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1233:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1235:0)" progress="0.816568">
+                <text>Nella Semplicità volontaria, spegnendo tutti gli input, smettiamo automaticamente di avere paura. Più passa il tempo, più diventa facile trovare il coraggio di cambiare, perché l’Allevamento smette di manipolarci. Allora ci si accorge di avere una forza insospettabile, di trovare il coraggio di afferrare la vita per le corna e iniziare a domarla. Inizia la vita vera: un’incredibile scossa d’adrenalina.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a2555c7a-2094-42ac-8fdd-963e770f44d2</dc:identifier>
+        <dc:date>2026-05-04T21:31:08Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1269:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1270/1:481)" progress="0.822485">
+                <text>Ecco allora che puoi ritagliarti una fetta di immortalità dedicando la tua vita a qualcosa di più nobile della produzione del superfluo: opere che rimangano nel tempo, che lascino il segno e rappresentino la tua eredità nei confronti del mondo. Libri, musica, arte, invenzioni, scoperte, innovazioni, insegnamenti, comunità, progetti educativi, movimenti culturali, tradizioni, volontariato, giardini, musei, biblioteche, edifici, simboli o loghi che diventano icone culturali.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e5b02abc-ce63-4e01-8b00-3598660ed860</dc:identifier>
+        <dc:date>2026-05-04T21:31:48Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1271:4)" end="OEBPS/Text/08_Capitolo_03.xhtml#point(/1/4/1273:0)" progress="0.828402">
+                <text>Se credi che queste forme di immortalità siano fuori dalla tua portata, devi sapere che ve n’è un’altra che invece è perpetuabile sostanzialmente da chiunque: i figli. In loro non sopravvive solo il nostro codice genetico, ma anche i nostri valori, i nostri gesti e i nostri insegnamenti. Ogni loro azione, scelta e conquista porta con sé un frammento di noi. Così, anche quando il nostro tempo terreno si concluderà, la nostra presenza resterà impressa nella vita che abbiamo generato. Ogni genitore, con la semplice presenza, con l’amore quotidiano e con l’esempio silenzioso, costruisce un’eredità che si prolunga oltre la propria vita.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:fd38f888-3bf8-4b5c-9720-25a606d18fc1</dc:identifier>
+        <dc:date>2026-05-05T06:37:03Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/93:4)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/94/1:159)" progress="0.905325">
+                <text>Per questo è importante avere sempre un’idea da inseguire, un progetto al quale non vedi l’ora di dedicarti, un traguardo motivante che vuoi raggiungere. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e61b1b0c-42cc-4f3e-bf2b-90a54610f954</dc:identifier>
+        <dc:date>2026-05-05T06:37:41Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/94/1:203)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/95:1)" progress="0.905325">
+                <text>sensazione di smarrimento: sentono di volere “qualcosa”, ma non sanno cosa. Questo perché si aspettano che l’ispirazione arrivi da sola, senza sapere che deve essere coltivata.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e901b755-032f-4c6a-a490-3fafe3e84049</dc:identifier>
+        <dc:date>2026-05-05T06:37:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/94/1:203)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/96/1:45)" progress="0.905325">
+                <text>sensazione di smarrimento: sentono di volere “qualcosa”, ma non sanno cosa. Questo perché si aspettano che l’ispirazione arrivi da sola, senza sapere che deve essere coltivata.
+
+   Prima di tutto esponi te stesso a cose nuove:</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:916c82ac-8a46-44cc-945d-da9c1bcde49b</dc:identifier>
+        <dc:date>2026-05-05T06:38:14Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/96/3:83)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/97:0)" progress="0.905325">
+                <text>Non devi cercare il “grande progetto della vita”: devi solo trovare qualcosa che ti ispiri anche solo temporaneamente, che inseguirai per un po’, forse porterai a termine, forse no. Non è importante: quando sarà il momento, passerai ad altro.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b3183b94-8268-4823-86d5-ee19f959e98a</dc:identifier>
+        <dc:date>2026-05-05T06:39:08Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/108/3:106)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/109:1)" progress="0.911243">
+                <text>Finché l’idea resta nella testa, ti sembrerà vaga, lontana, troppo grande per te e talvolta impossibile; appena provi, tutto cambia.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2d8591bd-a699-44ee-97eb-47c5ee5c8643</dc:identifier>
+        <dc:date>2026-05-05T06:39:18Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/99:4)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/105:1)" progress="0.905325">
+                <text>Un’idea o un progetto che fa per te ti farà rispondere positivamente alle tre domande fondamentali:
+
+   1. Mi fa alzare dal letto la mattina con più voglia?
+
+   2. Se nessuno mi pagasse, la farei lo stesso?
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0b2dd3d5-cf47-4892-ba93-66ecd04143c1</dc:identifier>
+        <dc:date>2026-05-05T06:39:52Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/105:4)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/108/3:105)" progress="0.911243">
+                <text>3. Dopo averci lavorato, mi sento svuotato o ricaricato?
+
+   Il progetto giusto, quello che ti permette di entrare nel Flow e stare bene, deve farti brillare gli occhi quando ne parli, venirti abbastanza naturale e non richiedere troppa fatica. Ricordati che spesso l’azione chiarisce ciò che la riflessione non riesce a definire. A un certo punto inizia e basta: fai piccoli passi ogni volta che hai un po’ di tempo da dedicarci e tutto ingranerà automaticamente.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c111b6c9-605c-447a-9908-950680f0c35d</dc:identifier>
+        <dc:date>2026-05-05T06:42:57Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/116/1:5)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/116/7:1)" progress="0.91716">
+                <text>Grazie per questo respiro, che mi ricorda che sono vivo.
+
+    Grazie per ciò che ho già, che è più che sufficiente.
+
+    Grazie per le persone che mi amano, che rendono questa vita un dono.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b7147c3e-5b47-4ac1-8050-3ee72181dd3d</dc:identifier>
+        <dc:date>2026-05-05T06:43:04Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/112/3:237)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/114/1:5)" progress="0.91716">
+                <text>meditazione della Metta Bhavana,73 un mantra che va ripetuto e che ha lo scopo di generare intenzionalmente sentimenti di benevolenza e gratitudine verso se stessi.
+
+   Io ne</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:5698e621-27e3-4eaa-b7b2-5f776f7a9daa</dc:identifier>
+        <dc:date>2026-05-05T06:43:26Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/122/1:170)" end="OEBPS/Text/09_Capitolo_04.xhtml#point(/1/4/122/5:63)" progress="0.91716">
+                <text>la gratitudine ti radica nel presente e ti fa godere di ciò che possiedi, mentre i nuovi progetti ti spingono verso il futuro e ti mantengono vitale e motivato.</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>

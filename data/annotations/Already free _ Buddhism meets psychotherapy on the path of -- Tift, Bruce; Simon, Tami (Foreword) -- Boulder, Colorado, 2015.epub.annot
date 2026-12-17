@@ -1,0 +1,620 @@
+
+<annotationSet xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://ns.adobe.com/digitaleditions/annotations">
+    <publication>
+        <dc:identifier>9781622034567</dc:identifier>
+        <dc:title>Already Free</dc:title>
+        <dc:creator>Bruce Tift</dc:creator>
+        <dc:description>&lt;p&gt;Why are more and more psychotherapists embracing meditation practice, while so many Buddhists are exploring psychology? &quot;Both psychology and Buddhism seek to provide freedom from suffering,&quot; explains Bruce Tift, &quot;yet each offers a completely different approach for reaching this goal.&quot; In &lt;i&gt;Already Free&lt;/i&gt;, Tift opens a fresh and provocative dialogue between these two profound perspectives on the human condition. Tift reveals how psychotherapy's &quot;Developmental&quot; approach of understanding the way our childhood wounds shape our adult selves both contradicts and supports the &quot;Fruitional&quot; approach of Buddhism, which tells us that the freedom we seek is always available. In this investigation, he uncovers insights for connecting with authentic experience, releasing behaviors that no longer serve us, enhancing our relationships, and more. &quot;When we use the Western and Eastern approaches together,&quot; writes Bruce Tift, &quot;they can help us open to all of life&amp;#8212;its richness, its...</dc:description>
+        <dc:language>en</dc:language>
+    </publication>
+    <annotation>
+        <dc:identifier>urn:uuid:0c9026de-8ae8-4375-a2ac-c84375803410</dc:identifier>
+        <dc:date>2026-03-27T07:42:28Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Introduction.html#point(/1/4/45:1)" end="OEBPS/xhtml/Introduction.html#point(/1/4/46/3:246)" progress="0.0627803">
+                <text>In a less familiar way, the Buddhist, or fruitional, view asserts that freedom lies in how we relate to our experience—whatever that experience is, whether we like it or don’t like it. So it’s not about whether we feel depressed or happy; rather, it’s about our willingness and ability to participate fully in any and all of our feelings.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:950bc231-a07e-4800-bd46-cefbb08a2821</dc:identifier>
+        <dc:date>2026-03-24T22:15:32Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Introduction.html#point(/1/4/15:1)" end="OEBPS/xhtml/Introduction.html#point(/1/4/17:0)" progress="0.044843">
+                <text>Clients come to see me for all sorts of reasons—relationship issues, personal issues, work issues. But underneath it all, they come to me for one reason: in some way, they are not experiencing themselves as free.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a932cbfd-cf01-41fb-bdb7-78a95b4cc2bc</dc:identifier>
+        <dc:date>2026-03-24T22:15:17Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Introduction.html#point(/1/4/18/7:22)" end="OEBPS/xhtml/Introduction.html#point(/1/4/18/7:266)" progress="0.044843">
+                <text>With the experience of freedom, life does not become perfect, but we do have a sense that everything is workable, that nothing is missing. When we don’t feel free, on the other hand, it seems like something is keeping us from experiencing joy</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:07c6ba47-63f4-463f-ad92-228d45b617c2</dc:identifier>
+        <dc:date>2026-03-28T11:27:27Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter01.html#point(/1/4/48/1:288)" end="OEBPS/xhtml/Chapter01.html#point(/1/4/48/3:83)" progress="0.103139">
+                <text>Any memories about the past are speculative, incomplete, and partial. Our version of our childhood is probably different now than it was ten years ago and will probably be different ten years from now. If we start to believe that the past is causing our present circumstances, then we’ve positioned ourselves as powerless victims.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:24e05a61-87cd-42c5-b658-fed63ae92aac</dc:identifier>
+        <dc:date>2026-03-28T11:30:25Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter01.html#point(/1/4/56/1:188)" end="OEBPS/xhtml/Chapter01.html#point(/1/4/56/1:314)" progress="0.107623">
+                <text>. As Aldous Huxley once wrote, “Experience is not what happens to a man; it is what a man does with what happens to him.” </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a2c5cfdf-8f47-4724-90b6-6ae47133b89f</dc:identifier>
+        <dc:date>2026-03-27T07:54:20Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter01.html#point(/1/4/29:1)" end="OEBPS/xhtml/Chapter01.html#point(/1/4/30/2:383)" progress="0.0941704">
+                <text>Darren never really tried; he never put himself on the line. In exchange he got the benefit of never having to acknowledge feeling like a failure and a disappointment, because he didn’t stay with anything long enough to fully invest himself. But the price tag was a chronic withholding from life and a corresponding tendency to withhold his full participation in his relationships.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:449851e1-cbab-44b0-9afd-460f7fb69b98</dc:identifier>
+        <dc:date>2026-04-06T08:23:38Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter01.html#point(/1/4/156/1:1)" end="OEBPS/xhtml/Chapter01.html#point(/1/4/156/4:0)" progress="0.170404">
+                <text>When I’m working with people, I often suggest a little practice as a homework assignment. For some period of time—a month maybe—I suggest they drop any claim that there’s something wrong. No more complaints, resentments, or blame for a whole month, just to see what else is there. Whenever they become aware of a complaint, I suggest they ask themselves: “What am I feeling right now that I don’t want to feel?”
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f947d9c0-2756-4493-9373-d588bc219bde</dc:identifier>
+        <dc:date>2026-03-27T07:57:52Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter01.html#point(/1/4/43:1)" end="OEBPS/xhtml/Chapter01.html#point(/1/4/44/3:10)" progress="0.0986547">
+                <text>While Western therapy is sometimes seen as overly focused on the past, it’s actually about the present. It’s about how most of us are, in a variety of ways, living as if the present were the past.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:24ddd685-84be-4e1a-be68-e76937de2f8d</dc:identifier>
+        <dc:date>2026-05-17T21:39:36Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/84/3:461)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/86:0)" progress="0.251121">
+                <text>The movie is still there, but we’re not bound by it. Our attention is free to roam beyond the film’s storyline, because the context has become so much bigger than the dark theater. From this point of view, we can consider that freedom may not actually come from improving the story that’s playing on the screen. In fact, it might come from placing whatever that story is, in all of its complexity, in a larger environment of awareness. Perhaps we don’t have to improve the story we tell about ourselves, about life, in order to experience freedom.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:96d168ea-88a2-462a-a67a-01b051a4edd0</dc:identifier>
+        <dc:date>2026-04-23T06:34:41Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/69:1)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/70/2:455)" progress="0.242152">
+                <text>We may begin to feel more relaxed, present, and confident, and we may gradually start to dissolve our self-absorption. When we’re struggling with life, trying to accomplish and avoid things in order to feel free, our attention tends to become very self-referential. When we feel that our survival is threatened, our awareness tends to contract. It’s a biological response. It’s very difficult to look at the flowers when we’re running from a bear.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:57682196-2cee-4056-a5ad-38d05eaba562</dc:identifier>
+        <dc:date>2026-04-23T06:33:05Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/66/1:398)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/68:0)" progress="0.242152">
+                <text>For every capacity we have, there are thousands of things we can’t do. We’re never going to be without limitations.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:72bbe3aa-204e-4376-acbc-4a269aad3cad</dc:identifier>
+        <dc:date>2026-05-18T21:25:23Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/110/1:37)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/110/1:261)" progress="0.269058">
+                <text>If “me” is a representation that we carry over time, all of us have to create a generic “me.” The self must be a very generalized, down-to-the-lowest-common-denominator sense of self, in order to carry it over time. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:58c565ca-aa65-49e7-bb52-40c8b9d27e66</dc:identifier>
+        <dc:date>2026-05-19T06:18:57Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/120/3:1)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/122:0)" progress="0.273543">
+                <text>We’re always trying to have more experiences that we like and to get rid of experiences that we don’t like, which in classic Buddhist philosophy is a primary cause of unnecessary suffering.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d10d1855-ee10-4cc7-b900-98b2b458cedb</dc:identifier>
+        <dc:date>2026-04-17T06:51:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/31:1)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/32/5:239)" progress="0.224215">
+                <text>Paradoxically, Tibetan Buddhism considers the ground and the fruition to be essentially the same. What we’re going to find out, after walking the path, is that our immediate experience was the whole point—right from the beginning! The whole journey is—and always was—about being present with reality.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d189de40-aa52-4755-bacc-295affd19905</dc:identifier>
+        <dc:date>2026-05-17T21:39:22Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/84/3:308)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/84/3:460)" progress="0.251121">
+                <text>Everything in the environment is so much more real, vast, and vivid than what’s on the movie screen that we don’t get so fascinated by it as easily.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:4ba479e7-4b0a-4d0a-ba25-8319edfd8fbd</dc:identifier>
+        <dc:date>2026-05-17T21:37:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/81:1)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/82/1:318)" progress="0.251121">
+                <text>From the fruitional view, on the other hand, it doesn’t really matter whether the content of our experience is conscious or unconscious. Again, there is an attitude of nonbias. We’re not trying to bring everything that has been repressed into consciousness. We accept that we will always be a mystery to ourselves.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b47ca78d-62aa-4ae7-b897-32ab0c4b91bb</dc:identifier>
+        <dc:date>2026-05-20T06:24:48Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/148/1:653)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/150/2:7)" progress="0.295964">
+                <text>If we get bored enough, we just might wake up to the truth of our experience—which is that there is no solid sense of self, that there is nothing to hold onto.
+ Another</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:f3f505da-033b-4426-865a-e8d5bc6bda5d</dc:identifier>
+        <dc:date>2026-05-20T06:20:58Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/142/1:820)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/142/3:254)" progress="0.29148">
+                <text>They may also find it insulting to suggest that they are fascinated—entertained—by negativity and drama. Yet let’s face it, that’s exactly why we go to the movies. Who’s going to pay ten dollars to watch two hours of peace and well-being? It’s boring; most of us would walk out of the theater. What we pay money for are problems:</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d419ca6b-9881-4fb8-838b-58ca280e59fd</dc:identifier>
+        <dc:date>2026-04-23T06:30:05Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/57:1)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/58/1:550)" progress="0.237668">
+                <text>So in approaching the fruitional view, a paradox arises. We have the experience that we’re “doing something”—we’re beginning to practice living in the greater context of awareness. But more and more, we start to understand that what we are “doing” is only happening in the present moment. It’s not designed to create anything in the future. We’re not trying to “achieve” enlightenment or wakefulness; it’s already here. Our work, then, becomes holding the intention to relax, over and over again, into what is already present.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a49e9557-216a-4b6f-9ab5-3f075d15e895</dc:identifier>
+        <dc:date>2026-04-23T06:35:31Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/68/1:386)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/68/1:605)" progress="0.242152">
+                <text>being kind toward, whatever it is we experience. We intentionally explore the claustrophobia of our profoundly limited human lives. As we discover that this is not a problem, we start to relax our struggle with reality.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a035e5c2-9a28-4324-9d15-8d134a8dd16c</dc:identifier>
+        <dc:date>2026-05-19T17:34:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/130/3:248)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/130/5:176)" progress="0.282511">
+                <text>It would be silly to try to get rid of this sense of self. And yet upon investigation, we may never find any solid, continual entity we can call a self. Instead, we appreciate and work with the appearance of self, while we gradually stop taking this appearance as if it were evidence of an actually existing self. Just as we gradually learn to appreciate the rainbow without trying to possess it or protect it from fading away, we might learn to appreciate this experience of self without needing to protect and improve </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:9000130f-cf44-446d-ba2f-67025c1222b2</dc:identifier>
+        <dc:date>2026-05-18T21:23:49Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/108/1:999)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/110:0)" progress="0.269058">
+                <text>No moment can be truly unique if we’re constantly linking it to previous moments.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:baadc8d2-0f04-44d6-a39f-4883a68a4d82</dc:identifier>
+        <dc:date>2026-05-17T21:36:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/82/1:468)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/83:0)" progress="0.251121">
+                <text>The work, from a fruitional point of view, is to gradually dissolve the apparent split between the content of our experience and the environment of awareness, whereas the work of the developmental view is to gradually dissolve the apparent split between the conscious and the unconscious.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7bba9410-54b2-471b-bd9c-99953b235ffa</dc:identifier>
+        <dc:date>2026-05-19T06:28:14Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/130/1:102)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/130/1:316)" progress="0.282511">
+                <text>the simultaneity of appearance and emptiness. This view asserts that we are always going to experience vivid appearances, but upon investigation, we will never find an essential nature to any of those appearances. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7a4a815f-765a-404f-810e-b656641b58a5</dc:identifier>
+        <dc:date>2026-05-20T06:23:29Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/146/1:688)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/146/3:53)" progress="0.295964">
+                <text>. Life is not interesting because it’s about us; rather, it’s interesting precisely because it’s not about us. It’s just interesting of its own accord.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:bdf50de1-156a-4850-86a3-2102aa99329b</dc:identifier>
+        <dc:date>2026-05-18T21:23:23Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/108/1:519)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/108/1:875)" progress="0.269058">
+                <text>If we see a tree, and we want to relate it to another tree, both trees must be reduced to their most generic elements. We see trunk, branches, and leaves—then we can link this particular living organism to previous organisms we’ve seen that have those same elements. But we lose the nuance of this particular tree, the one outside our window right now.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:aab6a99d-3e48-4d3d-b482-9928b10d6934</dc:identifier>
+        <dc:date>2026-04-23T06:32:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/60/1:348)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/60/1:877)" progress="0.237668">
+                <text>Regardless of circumstances, our experience is one of freedom. Resting in awareness is resting in a freedom that is not dependent on any conditions. We begin to see that, in the present moment, nothing is incomplete. There’s no deficit; there’s nothing missing. Everything is just what it is, with no comparisons possible until we introduce interpretations. Whatever the moment brings is workable, because our state of mind is always workable. As Trungpa Rinpoche said, “There’s no such thing as an underdeveloped moment.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:8f4b8936-94a0-4199-9419-40e618e537bf</dc:identifier>
+        <dc:date>2026-05-20T06:20:35Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter02.html#point(/1/4/142/1:450)" end="OEBPS/xhtml/Chapter02.html#point(/1/4/142/1:714)" progress="0.29148">
+                <text>From a fruitional point of view, on the other hand, we start to consider our “problems” as a form of entertainment. A lot of people don’t like that idea, of course! It contradicts their belief that their problems are solid, significant, real, and involuntary</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:820d4a22-e0ed-4695-87ad-2b51699f35ec</dc:identifier>
+        <dc:date>2026-05-22T12:57:36Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter03.html#point(/1/4/84/2:1580)" end="OEBPS/xhtml/Chapter03.html#point(/1/4/84/4:59)" progress="0.372197">
+                <text>What would our experience be if we gave ourselves permission to feel that we want to be free and that we don’t want to be free, with no resolution, ever?</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:47cb9e69-e402-4985-89ba-2c8b15449e65</dc:identifier>
+        <dc:date>2026-05-22T12:54:38Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter03.html#point(/1/4/82/1:63)" end="OEBPS/xhtml/Chapter03.html#point(/1/4/83:0)" progress="0.367713">
+                <text>Imagine that you could really be committed to who you are in this present moment, without qualifications. Any work you might choose to do—be it therapy, spiritual work, yoga, what have you—would basically be for practical reasons, for a sense of satisfaction. It’s not necessary. It’s just a choice. Down the road, you might extend your motivation, seeing that doing your personal work would benefit others as well. But that’s not the initial motivation. In fact, most of us are trying our best to take care of ourselves, which is the appropriate place to start, in my experience. But either way, any improvements you make to your own state of mind are a sort of added bonus. They are not necessary, because your life is workable just as it is, right now.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:6c9c6f7b-1f41-4644-8504-bef44e2716a1</dc:identifier>
+        <dc:date>2026-05-21T07:06:03Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter03.html#point(/1/4/24/1:117)" end="OEBPS/xhtml/Chapter03.html#point(/1/4/25:0)" progress="0.331839">
+                <text>Can we live consciously in each moment while we also are informed by the past and plan for the future? It’s the meeting—the interplay—of these modes of engagement that gives rise to the simultaneity of both conceptual clarity and open aliveness. And in this meeting, which is happening every moment, we find the experience of mystery, creativity, and freshness.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:89f1b2b3-f97e-43fc-8be3-351307980e2a</dc:identifier>
+        <dc:date>2026-05-23T16:21:04Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter03.html#point(/1/4/143:1)" end="OEBPS/xhtml/Chapter03.html#point(/1/4/145:0)" progress="0.412556">
+                <text>When we work only developmentally, though, it’s very common to focus so much on our history that we end up believing that some wound or unresolved issue in our past is somehow causing our current difficulties. We might then unconsciously postpone being fully engaged with our lives until we have resolved that issue. But how can something in the past cause something now? Perhaps what we call a “wound” is actually a refusal to stay fully present and embodied with very disturbing feelings that are only arising in this moment.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ece97e17-9ab2-44f1-81e6-7e69e45f146d</dc:identifier>
+        <dc:date>2026-05-21T07:01:04Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter03.html#point(/1/4/16/1:625)" end="OEBPS/xhtml/Chapter03.html#point(/1/4/16/1:784)" progress="0.327354">
+                <text>the fruitional approach encourages us to relax into our human experience as it already is, investigating experientially whether there’s actually any problem.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e0f389e1-48bb-45eb-8721-824693238462</dc:identifier>
+        <dc:date>2026-05-31T10:26:22Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/66/1:715)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/67:0)" progress="0.461883">
+                <text>But there is another possibility, which is to develop a confidence in our willingness and ability to experience our fear, anxiety, and negativity and to work with whatever may arise at any moment. Perhaps a confidence based on our own capacities will be more reliable than a feeling of safety that is dependent on circumstances we really have little control over.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:20948249-d0a6-43a4-b9a2-614a07ad6d6d</dc:identifier>
+        <dc:date>2026-06-11T20:44:05Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/124/3:38)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/124/3:1108)" progress="0.497758">
+                <text>Most of us unconsciously spend much of our time and energy using these strategies in an effort to create life circumstances that will feel safe, supportive, and positive and that won’t provoke anxiety. Unfortunately, one of the consequences of this approach of eliminating problems is that the more successful we are at cocreating life circumstances that seem to guarantee safety, the more likely it is we will start to feel stagnant or deadened. We’re no longer engaged with the spontaneity and unpredictability of things, and often we no longer feel fully alive. It’s like living in a gated community. It’s comfortable, but something’s missing. What we often end up doing, then, is “hiring” a partner who is the representation of the “other”—of whatever it is we are trying to repress. The benefit is that we feel more aliveness; it gives us some relief from this safe little world we’ve created. But the flip side is that this person appears to be a threat to our safety and comfort, so we end up with a very complicated, ambivalent relationship</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:96af4339-fcd9-4191-8710-7b1103ee9e1b</dc:identifier>
+        <dc:date>2026-06-13T20:47:56Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/146/1:561)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/146/5:56)" progress="0.515695">
+                <text>Buddhist practices are really an invitation to drop our fascination with what we are experiencing and attend to the already existing awareness of our experience. Awareness is already always present.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:395da940-14eb-415b-86f6-e2724d5791ae</dc:identifier>
+        <dc:date>2026-05-29T06:38:11Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/27:1)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/28/5:8)" progress="0.434978">
+                <text>When we’re feeling anxious, generally we sense that there’s some sort of impending threat. Intense physical sensations arise, which energize us and focus our attention on the search for danger. There is often a sense of imminent catastrophe, which is interesting because often we can’t even name what it is we’re anxious about. Anxiety is an immediate response to a possible threat, which is different from fear. Fear is an immediate response to an immediate threat.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ccdbc926-c432-4915-bc66-dc537f234906</dc:identifier>
+        <dc:date>2026-05-31T10:36:43Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/78/2:303)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/79:0)" progress="0.470852">
+                <text>Anxiety, from a spiritual path perspective, can therefore be understood as the accurate perception of the basically open nature of life, as seen from the reference point of egoic process. The egoic process is that aspect of the self that, quite understandably, wants to feel comfortable, happy, safe, secure, and in control. When faced with the reality of how open everything actually is, that part of us basically freaks out.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b85e246d-00ac-43eb-8ac3-0154bdcd1fc9</dc:identifier>
+        <dc:date>2026-06-07T16:05:13Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/86/1:444)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/86/1:528)" progress="0.475336">
+                <text>Upon investigation, we find that we don’t know anything that’s really important.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:9acead0c-640c-462b-8f12-0669314da658</dc:identifier>
+        <dc:date>2026-05-31T10:35:51Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/76/1:892)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/77:0)" progress="0.470852">
+                <text>From the Buddhist perspective, the nature of life—and of our own mind—is basically open. There is no foundation; no ground to stand on. We can consciously participate in this open nature, but we can’t know it.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:98ae3038-a7b8-4192-b674-c7aed81321d3</dc:identifier>
+        <dc:date>2026-05-31T10:35:24Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/76/1:366)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/76/1:583)" progress="0.470852">
+                <text>. We can never solve our lives. Life is not a thing that can be broken and then fixed. Life is a process, and we can never solve a process. We can only participate in this process, either consciously or unconsciously.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:d94cff24-efd4-46b4-9c2e-c29f0da0bab6</dc:identifier>
+        <dc:date>2026-06-13T20:51:10Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/153:1)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/154/3:142)" progress="0.520179">
+                <text>What most couples don’t understand is that by placing the cause of their disturbance outside of themselves, they’re assuming a powerless child/victim position. This position itself is the main source of their distress. In the meantime, they’re missing an opportunity to learn how to deal with their own disturbance. They’re basically saying, “My life would be so much better if only you would be who I want you to be and not who you are.”</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:a9f9b112-583f-4367-8392-7fbd9c683ed2</dc:identifier>
+        <dc:date>2026-06-12T07:41:48Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/144/1:999)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/144/1:1069)" progress="0.515695">
+                <text>This fascination is unconsciously used as a distraction from awareness</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:483f7fb1-f16c-4c87-8316-37ff3da674a3</dc:identifier>
+        <dc:date>2026-06-14T08:07:53Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter04.html#point(/1/4/172/1:569)" end="OEBPS/xhtml/Chapter04.html#point(/1/4/172/1:752)" progress="0.533632">
+                <text>. As we commit to and welcome the experience of anxiety as an approximation of open mind, we begin to see for ourselves whether it’s an accurate signal that our survival is at risk.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:78676ea1-c812-4b1c-b5fb-18c17a189bfd</dc:identifier>
+        <dc:date>2026-06-26T05:13:38Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/138/1:361)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/140:0)" progress="0.61435">
+                <text>. Staying at the sensation level supports this process, because it helps us see that there’s actually no real threat. The experience may be scary or overwhelming, but that’s actually not a problem. We begin to have an approximation of what, in Buddhist jargon, is called the experience of self-liberation. We see that our experience is self-liberating—it takes care of itself. We don’t have to do anything with our experience. When we stay embodied, our experience simply arises, dwells, and then falls away.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:e4704ec9-2a2a-43ed-99ab-94a673c597ac</dc:identifier>
+        <dc:date>2026-06-15T10:23:28Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/70/3:189)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/70/3:189)" progress="0.578475"/>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:c174ea33-d247-4cce-bd0a-687bb8e9f70f</dc:identifier>
+        <dc:date>2026-06-15T10:14:15Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/68/1:354)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/70:0)" progress="0.573991">
+                <text>Perhaps I am going to feel this way, off and on, for the rest of my life. I certainly have felt it for a long time, maybe all of my life up until now. There’s no evidence that it’s just going to go away. I’ve been to therapy. I’ve done spiritual practice. Maybe it’s time to actually explore the possibility of having a relationship with this experience that I don’t like? Maybe that would be a new approach, instead of my increasingly sophisticated attempts to make it go away.” Although this exercise may sound depressing, it’s actually an expression of confidence in oneself—in one’s ability to participate consciously in the full range of human experiencing.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0e13b94b-930f-4446-aefc-177f35eb728d</dc:identifier>
+        <dc:date>2026-06-15T10:04:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/62/1:683)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/62/3:198)" progress="0.573991">
+                <text>Understanding this, we can then appreciate the view that sanity is actually a counterinstinctual practice. It is not an achievement; rather, it is a practice, never resolved, always requiring more effort in the moment than the practice of neurosis. We can’t wait until we feel safe to practice sanity. </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:ed3f6050-6ef1-480e-9d6a-dc3de67c1ad5</dc:identifier>
+        <dc:date>2026-06-25T20:00:47Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/128/1:131)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/130:0)" progress="0.609865">
+                <text>The more we have dissociated—as a way of gaining security or stability—the less we’re in touch with what’s actually true at the moment. And the less we’re in touch with what’s most fundamentally true, the less confidence we have. It’s a paradox: the more we avoid immediacy and intensity so that our lives feel more stable and workable, the less confidence we have in our ability to work with ourselves and our lives.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:2cdd5488-810e-490d-afad-03e891f8e756</dc:identifier>
+        <dc:date>2026-06-20T20:08:45Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/124/1:394)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/124/1:445)" progress="0.609865">
+                <text> what the outcome will be. Instead, it’s about a </text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:858c74a2-fd85-4a13-b679-2e8318346a37</dc:identifier>
+        <dc:date>2026-06-15T10:28:32Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/91:1)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/92/1:295)" progress="0.587444">
+                <text>It’s important to say again that interpretations are in no way wrong or a problem. Concepts are very important. We need to be able to think conceptually in order to live more than biological lives. To recognize patterns, to plan for the future, to imagine possibilities—all require thinking.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:9ad37f9c-7904-48ce-becb-d19f8c8364c5</dc:identifier>
+        <dc:date>2026-06-15T10:28:47Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/92/1:398)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/92/3:244)" progress="0.587444">
+                <text>. To me, the point is to move more and more in the direction of choice—spontaneous, immediate choice between our concepts and our embodied immediacy. That way, we can decide in the present moment, “Do I want to use interpretations right now, or do I want to stay in and use immediate, nonconceptual experience?</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:95674c57-9478-4520-bbd8-4b974cded8ee</dc:identifier>
+        <dc:date>2026-06-14T20:23:46Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/28/5:487)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/30:0)" progress="0.55157">
+                <text>We ask if we’re a “glass half empty” or a “glass half full” type of person. Actually, the glass is always completely full, just not of what we think we need or want. The glass is full of water and of air. Our life is full of experiences we like and those we don’t like.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:3cf38d96-cca6-4dea-929e-b35ca3b0bca2</dc:identifier>
+        <dc:date>2026-06-15T10:14:35Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/70/1:34)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/70/3:86)" progress="0.573991">
+                <text>, we are giving up the child’s wish for a safe, protected, happy life—an infantilized life—and committing to an adult life. We’re committing to a willingness to experience and work with whatever is true, whether we like it or not.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1397aa14-2cb4-44f7-a31c-f63770222e42</dc:identifier>
+        <dc:date>2026-06-20T20:09:21Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter05.html#point(/1/4/124/1:569)" end="OEBPS/xhtml/Chapter05.html#point(/1/4/124/1:636)" progress="0.609865">
+                <text> this ground will probably be what’s most accurate and useful for</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:7bc5fcdc-a5ef-494e-b9b7-719f044a6668</dc:identifier>
+        <dc:date>2026-07-24T19:43:21Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter06.html#point(/1/4/42/6:869)" end="OEBPS/xhtml/Chapter06.html#point(/1/4/44:0)" progress="0.672646">
+                <text>we acknowledge that everything appears to have its own independent nature and, upon examination, turns out not to have its own objective existence.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:b32689b4-90bc-41a9-8d8e-d1ce41a84678</dc:identifier>
+        <dc:date>2026-07-24T19:43:31Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter06.html#point(/1/4/44/1:69)" end="OEBPS/xhtml/Chapter06.html#point(/1/4/44/1:302)" progress="0.672646">
+                <text> certainly looks like there’s a rainbow in the sky, and it wouldn’t make sense to deny this experience. But upon investigation, there is actually no independently existing rainbow there. It’s a completely relational experience.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:0517fe8c-4be3-41aa-b535-44ea8ce9aedd</dc:identifier>
+        <dc:date>2026-06-26T05:37:33Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter06.html#point(/1/4/14/1:935)" end="OEBPS/xhtml/Chapter06.html#point(/1/4/16:0)" progress="0.654709">
+                <text>. The fact that my feelings of irritation were being triggered directs my awareness toward exactly what it is I have to work on. If I want to free myself of my own conditioned history and be able to show up confidently in the present moment—choosing my life as an adult rather than reenacting my childhood—I must learn how to be with feelings of dependency.
+</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:1ff41cc6-039e-40f3-bc61-92fe2284bdaf</dc:identifier>
+        <dc:date>2026-08-05T20:29:40Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter06.html#point(/1/4/48/3:140)" end="OEBPS/xhtml/Chapter06.html#point(/1/4/48/5:123)" progress="0.672646">
+                <text>As F. Scott Fitzgerald said, “The test of a first-rate intelligence is the ability to hold two opposed ideas in the mind at the same time, and still retain the ability to function.” And Michael J. Gelb, author of How to Think Like Leonardo Da Vinci, named “sfumato”—or the capacity to hold contradictions and uncertainty—as one of Da Vinci’s “seven principles.</text>
+            </fragment>
+        </target>
+    </annotation>
+    <annotation>
+        <dc:identifier>urn:uuid:69e5c87b-b684-4b93-bbb9-b9956f98388b</dc:identifier>
+        <dc:date>2026-08-05T20:31:42Z</dc:date>
+        <dc:creator>urn:uuid:acbea043-dcae-4a2f-9505-2dfd12705ad5</dc:creator>
+        <target>
+            <fragment start="OEBPS/xhtml/Chapter06.html#point(/1/4/52/1:2)" end="OEBPS/xhtml/Chapter06.html#point(/1/4/52/1:621)" progress="0.67713">
+                <text> the field of quantum physics, Niels Bohr proposed the principle of complementarity: Because reality is so complex, so basically unknowable, the best approximations of reality must allow contradictory descriptions and understandings. We can understand light as both a wave and a particle. I like my job; I feel drained by my job. I want life to be fair; I know that life isn’t fair. I want to feel more alive; I want to keep the security of what’s familiar. If I can tolerate the sense that there’s no formula to count on, not even the formula of pretending that I have conflicting feelings that must be resolved,</text>
+            </fragment>
+        </target>
+    </annotation>
+</annotationSet>
