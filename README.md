@@ -16,7 +16,7 @@ This is a simple app to read book annotations.
 - Sort and search annotations by date, title, author, and number of annotations
 
 ## Tech Stack
-- Nuxt 3
+- Nuxt 4
 - TailwindCSS 4
 - DaisyUI 5
 
