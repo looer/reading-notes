@@ -13,7 +13,10 @@ This is a simple app to read book annotations.
 ## Features
 - Parse and display book annotations
 - Clean and simple paper-like interface
-- Sort and search annotations by date, title, author, and number of annotations
+- Sort and search books by date, title, author, and number of annotations
+- Full-text search across all your notes
+- Favorites, saved on your device
+- Mobile friendly, installable as an app and readable offline
 
 ## Tech Stack
 - Nuxt 4
@@ -40,7 +43,13 @@ npm start
 
 ## Using Your Own Annotations
 
-Replace the annotations in the `data/annotations` directory
+Connect your Kobo via USB and run:
+
+```bash
+npm run import
+```
+
+It copies new and updated `.epub.annot` files from `Digital Editions/Annotations` on the Kobo into `data/annotations`, cleaning up file names (e.g. ` - libgen.li` suffixes). Use `npm run import -- --dry-run` to preview the changes, or `npm run import -- <folder>` to import from another folder.
 
 ## Sample Data
 The `data/annotations` directory contains my annotations to demonstrate the application's functionality.

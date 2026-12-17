@@ -8,7 +8,8 @@
     "start": "npm run dev -- --host",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "import": "node --env-file-if-exists=.env scripts/import-kobo.js"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

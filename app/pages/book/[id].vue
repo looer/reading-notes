@@ -1,75 +1,64 @@
 <!-- pages/book/[id].vue -->
 <template>
   <div v-if="book" class="max-w-4xl mx-auto">
-    <header class="mb-20">
-      <h1 class="text-3xl font-bold mb-2 text-center font-serif">
+    <header class="mb-10 sm:mb-20">
+      <h1 class="text-2xl sm:text-3xl font-bold mb-2 text-center font-serif">
         {{ book.title }}
       </h1>
-      <p class="text-xl opacity-75 text-center">by {{ book.author }}</p>
+      <p class="text-lg sm:text-xl opacity-75 text-center">
+        by {{ book.author }}
+      </p>
     </header>
 
-    <div class="space-y-12">
-      <div
+    <div class="space-y-6 sm:space-y-12">
+      <AnnotationCard
         v-for="annotation in book.annotations"
         :key="annotation.identifier"
-        :id="annotation.identifier"
-        class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all group"
-        :class="{
-          'ring-2 ring-primary': route.hash === `#${annotation.identifier}`,
-        }">
-        <div class="card-body">
-          <blockquote class="text-2xl font-serif leading-relaxed">
-            <IconsQuote class="w-8 h-8 opacity-50 sm:m-6" />
-            <p class="mx-auto py-6 sm:px-12 whitespace-pre-line text-pretty">
-              {{ annotation.text }}
-            </p>
-            <IconsQuote
-              class="w-8 h-8 opacity-50 ml-auto sm:mr-6 sm:mb-6 rotate-180" />
-          </blockquote>
-
-          <div class="card-actions justify-between items-center opacity-50">
-            <div class="pl-12">
-              {{ new Date(annotation.date).toLocaleString() }}
-            </div>
-
-            <div class="">
-              <button
-                class="btn btn-ghost sm:opacity-0 group-hover:opacity-100 transition-opacity"
-                @click="copyAnnotation(annotation, book)">
-                <div class="tooltip" data-tip="Copy">
-                  <span class="sr-only">Copy</span>
-                  <IconsCopy class="w-6 h-6" />
-                </div>
-              </button>
-              <button
-                class="btn btn-ghost sm:opacity-0 group-hover:opacity-100 transition-opacity"
-                @click="tweetAnnotation(annotation, book)">
-                <div class="tooltip" data-tip="Tweet">
-                  <span class="sr-only">Tweet</span>
-                  <IconsXLogo class="w-6 h-6" />
-                </div>
-              </button>
-              <button
-                class="btn btn-ghost"
-                @click="favoriteAnnotation(annotation, book)">
-                <div
-                  v-if="isFavorite"
-                  class="tooltip"
-                  data-tip="Mark as favorite">
-                  <span class="sr-only">Mark as favorite</span>
-                  <IconsStarFavorite
-                    class="w-6 h-6 sm:opacity-0 group-hover:opacity-100 transition-opacity" />
-                </div>
-                <div v-else class="tooltip" data-tip="Unmark as favorite">
-                  <span class="sr-only">Unmark as favorite</span>
-                  <IconsStar class="w-6 h-6 opacity-100" />
-                </div>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
+        :annotation="annotation"
+        :book="book"
+        :highlighted="route.hash === `#${annotation.identifier}`" />
     </div>
+
+    <div class="flex justify-center mt-12 sm:mt-20">
+      <button class="btn btn-success" @click="goToRandomNote">
+        Another random note
+      </button>
+    </div>
+
+    <nav
+      v-if="previousBook || nextBook"
+      class="grid grid-cols-2 gap-4 mt-8 mb-8"
+      aria-label="Other books">
+      <NuxtLink
+        v-if="previousBook"
+        :to="`/book/${previousBook.slug}`"
+        class="card bg-base-100 hover:bg-base-300 transition-colors">
+        <div class="card-body p-4">
+          <span class="text-xs uppercase opacity-60">← Previous</span>
+          <span class="font-serif font-bold line-clamp-2">
+            {{ previousBook.title }}
+          </span>
+          <span class="text-sm opacity-75 truncate">
+            {{ previousBook.author }}
+          </span>
+        </div>
+      </NuxtLink>
+      <div v-else></div>
+      <NuxtLink
+        v-if="nextBook"
+        :to="`/book/${nextBook.slug}`"
+        class="card bg-base-100 hover:bg-base-300 transition-colors text-right">
+        <div class="card-body p-4">
+          <span class="text-xs uppercase opacity-60">Next →</span>
+          <span class="font-serif font-bold line-clamp-2">
+            {{ nextBook.title }}
+          </span>
+          <span class="text-sm opacity-75 truncate">
+            {{ nextBook.author }}
+          </span>
+        </div>
+      </NuxtLink>
+    </nav>
   </div>
   <div v-else-if="isPending" class="flex justify-center items-center h-64">
     <span class="loading loading-spinner loading-lg"></span>
@@ -91,45 +80,41 @@
 </template>
 
 <script setup lang="ts">
-import type { Book, Annotation } from "~/utils/parser"
+import type { Book } from "~/utils/parser"
 
 const route = useRoute()
-const { data: books, pending: isPending } = await useFetch<Book[]>("/api/books")
-
-const book = computed(() =>
-  books.value?.find((b) => b.slug === route.params.id)
+const { data: book, pending: isPending } = await useFetch<Book>(
+  () => `/api/books/${route.params.id}`
 )
 
-const isFavorite = ref(false) // TODO: get from local storage
+// Previous/next follow the order (and search) currently set in the book list
+const { data: books } = await useBookSummaries()
+const sortedBooks = useSortedBooks(books)
+const currentIndex = computed(() =>
+  sortedBooks.value.findIndex((b) => b.slug === route.params.id)
+)
+const previousBook = computed(() =>
+  currentIndex.value > 0 ? sortedBooks.value[currentIndex.value - 1] : undefined
+)
+const nextBook = computed(() =>
+  currentIndex.value >= 0
+    ? sortedBooks.value[currentIndex.value + 1]
+    : undefined
+)
 
-const tweetAnnotation = (annotation: Annotation, book: Book) => {
-  const url = new URL("https://twitter.com/intent/tweet")
-  const tweetText = formatAnnotation(annotation, book)
-  url.searchParams.set("text", tweetText)
-  window.open(url.toString(), "_blank")
+const { goToRandomNote } = useRandomNavigation()
+
+// Center the highlighted note: on first load and when the hash changes on the same page
+const scrollToHash = () => {
+  if (!route.hash) return
+  nextTick(() => {
+    // ids look like "urn:uuid:…", which is not a valid CSS selector
+    const element = document.getElementById(
+      decodeURIComponent(route.hash.slice(1))
+    )
+    element?.scrollIntoView({ behavior: "smooth", block: "center" })
+  })
 }
-
-const copyAnnotation = (annotation: Annotation, book: Book) => {
-  navigator.clipboard.writeText(formatAnnotation(annotation, book))
-}
-
-const favoriteAnnotation = (annotation: Annotation, book: Book) => {
-  isFavorite.value = !isFavorite.value
-}
-
-const formatAnnotation = (annotation: Annotation, book: Book) => {
-  return `${annotation.text}\n\n- ${book.author}, ${book.title}`
-}
-
-// Scroll to annotation if hash is present
-onMounted(() => {
-  if (route.hash) {
-    nextTick(() => {
-      const element = document.querySelector(route.hash)
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth", block: "center" })
-      }
-    })
-  }
-})
+onMounted(scrollToHash)
+watch(() => route.hash, scrollToHash)
 </script>

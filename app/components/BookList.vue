@@ -1,6 +1,6 @@
 <!-- components/BookList.vue -->
 <template>
-  <nav class="menu p-4">
+  <nav class="menu w-full min-w-0 p-4">
     <div v-if="pending" class="flex justify-center p-4">
       <span class="loading loading-spinner loading-md"></span>
     </div>
@@ -28,17 +28,19 @@
             <input
               type="search"
               class="grow"
-              placeholder="Search"
+              placeholder="Search books and notes"
               v-model="search"
               ref="searchInput"
             />
-            <kbd class="kbd kbd-sm">⌘</kbd>
-            <kbd class="kbd kbd-sm">K</kbd>
+            <template v-if="shortcut">
+              <kbd class="kbd kbd-sm hidden lg:inline-flex">⌘</kbd>
+              <kbd class="kbd kbd-sm hidden lg:inline-flex">K</kbd>
+            </template>
           </label>
         </div>
         <div class="flex gap-2 mb-3">
           <fieldset class="fieldset w-full">
-            <select id="sort" v-model="sortBy" class="select select-bordered">
+            <select v-model="sortBy" aria-label="Sort books" class="select select-bordered">
               <option value="annotations">Sort by annotations</option>
               <option value="title">Sort by title</option>
               <option value="author">Sort by author</option>
@@ -52,69 +54,91 @@
         v-for="book in sortedBooks"
         :key="book.fileName"
         :to="`/book/${book.slug}`"
-        class="card card-compact mb-2 hover:bg-base-200 transition-all"
+        class="card card-sm mb-2 w-full hover:bg-base-200 transition-all"
         :class="{ 'bg-base-200': route.params.id === book.slug }"
       >
         <div class="card-body">
           <h3 class="card-title text-base">{{ book.title }}</h3>
           <p class="text-sm opacity-75">{{ book.author }}</p>
           <p class="text-xs badge badge-outline">
-            {{ book.annotations.length }} annotations
+            {{ book.annotationCount }} annotations
           </p>
         </div>
       </NuxtLink>
+
+      <template v-if="noteQuery">
+        <h4 class="menu-title px-0 mt-4 flex items-center gap-2">
+          In your notes
+          <span v-if="notesPending" class="loading loading-spinner loading-xs"></span>
+          <span v-else class="badge badge-sm">
+            {{ notes?.length ?? 0 }}{{ notes?.length === 50 ? "+" : "" }}
+          </span>
+        </h4>
+        <NuxtLink
+          v-for="note in notes"
+          :key="note.identifier"
+          :to="`/book/${note.slug}#${note.identifier}`"
+          class="card card-sm mb-2 w-full hover:bg-base-200 transition-all">
+          <div class="card-body min-w-0">
+            <p class="font-serif text-sm leading-snug [overflow-wrap:anywhere]">
+              {{ note.before }}<mark class="bg-warning/40 text-inherit rounded-sm">{{ note.match }}</mark>{{ note.after }}
+            </p>
+            <p class="text-xs opacity-60 truncate">{{ note.title }}</p>
+          </div>
+        </NuxtLink>
+      </template>
+
+      <p
+        v-if="!sortedBooks.length && (!noteQuery || (!notesPending && !notes?.length))"
+        class="text-center opacity-60 py-6">
+        Nothing found for “{{ search }}”
+      </p>
     </template>
   </nav>
 </template>
 
 <script setup lang="ts">
-import type { Book } from "~/utils/parser"
-import { useMagicKeys, whenever } from "@vueuse/core"
-import { ref } from "vue"
+import { refDebounced, useMagicKeys, whenever } from "@vueuse/core"
+import type { NoteMatch } from "~~/server/api/search.get"
+
+const props = withDefaults(defineProps<{ shortcut?: boolean }>(), {
+  shortcut: true,
+})
 
 const searchInput = ref<HTMLInputElement>()
-const { meta_k } = useMagicKeys()
+const drawerOpen = useDrawerOpen()
 
-whenever(meta_k, () => {
-  const drawer = document.getElementById("sidebar-drawer") as HTMLInputElement
-  if (drawer && !drawer.checked) {
-    drawer.checked = true
+if (props.shortcut) {
+  const { meta_k } = useMagicKeys()
+  whenever(meta_k, () => {
+    drawerOpen.value = true
+    // wait for the drawer to open before focusing the search input
+    setTimeout(() => {
+      searchInput.value?.focus()
+    }, 150)
+  })
+}
+
+const { pending, data: books, error } = await useBookSummaries()
+const { search, sortBy } = useBookListState()
+const sortedBooks = useSortedBooks(books)
+
+// Full-text search in the notes, from 3 characters on
+const debouncedSearch = refDebounced(search, 250)
+const noteQuery = computed(() => {
+  const q = debouncedSearch.value.trim()
+  return q.length >= 3 ? q : ""
+})
+const { data: notes, pending: notesPending } = useFetch<NoteMatch[]>(
+  "/api/search",
+  {
+    query: { q: noteQuery },
+    server: false,
+    lazy: true,
+    immediate: !!noteQuery.value,
+    watch: [noteQuery],
+    default: () => [],
   }
-  //we wait for the drawer to open before focusing the search input
-  setTimeout(() => {
-    searchInput.value?.focus()
-  }, 150)
-})
-
-const { pending, data: books, error } = await useFetch<Book[]>("/api/books")
+)
 const route = useRoute()
-
-const search = ref("")
-const sortBy = ref("annotations")
-
-const filteredBooks = computed(() => {
-  return (books.value ?? []).filter((book) => {
-    return (
-      book.title.toLowerCase().includes(search.value.toLowerCase()) ||
-      book.author.toLowerCase().includes(search.value.toLowerCase())
-    )
-  })
-})
-
-const sortedBooks = computed(() => {
-  return filteredBooks.value.sort((a: Book, b: Book) => {
-    if (sortBy.value === "title") {
-      return a.title.localeCompare(b.title)
-    } else if (sortBy.value === "author") {
-      return a.author.localeCompare(b.author)
-    } else if (sortBy.value === "date") {
-      return (
-        new Date(b.annotations[0]?.date || 0).getTime() -
-        new Date(a.annotations[0]?.date || 0).getTime()
-      )
-    } else {
-      return b.annotations.length - a.annotations.length
-    }
-  })
-})
 </script>
