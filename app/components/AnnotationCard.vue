@@ -54,8 +54,9 @@
             "
             :aria-pressed="favorite"
             @click="toggleFavorite(annotation, book)">
+            <!-- Opens to the left: centered, it would stick out of the screen on mobile -->
             <div
-              class="tooltip"
+              class="tooltip tooltip-left"
               :data-tip="favorite ? 'Remove from favorites' : 'Add to favorites'">
               <span class="sr-only">
                 {{ favorite ? "Remove from favorites" : "Add to favorites" }}
