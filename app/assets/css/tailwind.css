@@ -1,6 +1,85 @@
 @import "tailwindcss";
+@import "@fontsource-variable/literata/opsz.css";
 
 @plugin "daisyui" {
-    themes: retro --default, halloween --prefersdark;
+    themes: retro --default;
     logs: false;
+}
+
+/* Night reading: ink-blue paper, warm white text, Kobo highlighter yellow */
+@plugin "daisyui/theme" {
+    name: "inkwell";
+    default: false;
+    prefersdark: true;
+    color-scheme: dark;
+    --color-base-100: #1d2435;
+    --color-base-200: #151b29;
+    --color-base-300: #2a3349;
+    --color-base-content: #e9e3d3;
+    --color-primary: #f1d36b;
+    --color-primary-content: #2a2410;
+    --color-secondary: #8fb3c9;
+    --color-secondary-content: #10202b;
+    --color-accent: #9fc7b0;
+    --color-accent-content: #10201a;
+    --color-neutral: #0f1420;
+    --color-neutral-content: #e9e3d3;
+    --color-info: #7fb0e0;
+    --color-info-content: #0d1a2a;
+    --color-success: #8cc59a;
+    --color-success-content: #0f2015;
+    --color-warning: #f1d36b;
+    --color-warning-content: #2a2410;
+    --color-error: #e78a7e;
+    --color-error-content: #2a100c;
+    --radius-selector: 1rem;
+    --radius-field: 0.5rem;
+    --radius-box: 0.75rem;
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+    --border: 1px;
+    --depth: 0;
+    --noise: 0;
+}
+
+@theme {
+    --font-serif: "Literata Variable", Georgia, serif;
+}
+
+/* A highlighter stroke under each line, like a Kobo highlight.
+   It sits below the letters (baseline and descenders), so the text keeps full contrast.
+   It follows each line when the passage wraps. */
+.marker {
+    --marker-color: color-mix(in oklab, var(--color-primary) 72%, transparent);
+    --marker-height: 30%;
+    background-image: linear-gradient(
+        100deg,
+        transparent 0.4%,
+        var(--marker-color) 1.2%,
+        color-mix(in oklab, var(--marker-color) 80%, transparent) 45%,
+        var(--marker-color) 98.5%,
+        transparent 99.6%
+    );
+    background-repeat: no-repeat;
+    background-size: 100% var(--marker-height);
+    background-position: 0 100%;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    padding-inline: 0.08em;
+}
+
+/* The stroke is drawn once, when a passage appears */
+@media (prefers-reduced-motion: no-preference) {
+    .marker-draw {
+        animation: marker-draw 1.1s cubic-bezier(0.6, 0, 0.3, 1) 0.15s both;
+    }
+}
+
+@keyframes marker-draw {
+    from {
+        background-size: 0% var(--marker-height);
+    }
+    to {
+        background-size: 100% var(--marker-height);
+    }
 }

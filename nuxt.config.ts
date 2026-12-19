@@ -16,7 +16,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'description', content: 'View your Kobo reader annotations' },
         { name: 'theme-color', content: '#ece3ca', media: '(prefers-color-scheme: light)' },
-        { name: 'theme-color', content: '#1b1816', media: '(prefers-color-scheme: dark)' },
+        { name: 'theme-color', content: '#151b29', media: '(prefers-color-scheme: dark)' },
         { name: 'mobile-web-app-capable', content: 'yes' },
         { name: 'apple-mobile-web-app-title', content: 'Notes' }
       ],

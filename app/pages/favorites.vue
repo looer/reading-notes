@@ -1,7 +1,9 @@
 <template>
   <div class="max-w-4xl mx-auto">
-    <header class="mb-10 sm:mb-16 text-center">
-      <h1 class="text-2xl sm:text-3xl font-bold mb-2 font-serif">Favorites</h1>
+    <header class="mb-8 sm:mb-12 text-center">
+      <h1 ref="heading" class="text-2xl sm:text-3xl font-bold mb-2 font-serif">
+        Favorites
+      </h1>
       <p class="opacity-75">
         {{ favoriteList.length }}
         {{ favoriteList.length === 1 ? "note" : "notes" }} saved on this device
@@ -25,5 +27,8 @@
 
 <script setup lang="ts">
 const { favoriteList } = useFavorites()
+
+const heading = ref<HTMLElement>()
+useObservePageHeading(heading)
 useHead({ title: "Favorites · Reading Notes" })
 </script>

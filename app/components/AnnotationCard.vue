@@ -3,35 +3,34 @@
     :id="annotation.identifier"
     class="card bg-base-100 shadow-xl hover:shadow-2xl transition-all group scroll-mt-20"
     :class="{ 'ring-2 ring-primary': highlighted }">
-    <div class="card-body p-5 sm:p-8">
+    <div class="card-body p-5 sm:p-10 gap-0">
       <NuxtLink
         v-if="showBook"
         :to="`/book/${book.slug}#${annotation.identifier}`"
-        class="link link-hover text-sm opacity-75 mb-2">
+        class="link link-hover text-sm opacity-75 mb-4">
         {{ book.title }} — {{ book.author }}
       </NuxtLink>
 
       <blockquote class="text-xl sm:text-2xl font-serif leading-relaxed">
-        <IconsQuote class="w-6 h-6 sm:w-8 sm:h-8 opacity-50 sm:m-6" />
-        <p class="mx-auto py-4 sm:py-6 sm:px-12 whitespace-pre-line text-pretty">
-          {{ annotation.text }}
-        </p>
+        <IconsQuote class="size-6 sm:size-7 opacity-40 mb-3" aria-hidden="true" />
+        <p class="whitespace-pre-line text-pretty">{{ annotation.text }}</p>
         <IconsQuote
-          class="w-6 h-6 sm:w-8 sm:h-8 opacity-50 ml-auto sm:mr-6 sm:mb-6 rotate-180" />
+          class="size-6 sm:size-7 opacity-40 mt-3 ml-auto rotate-180"
+          aria-hidden="true" />
       </blockquote>
 
-      <div class="card-actions justify-between items-center">
+      <div class="flex justify-between items-center mt-4 -mb-2 sm:-mb-4">
         <NuxtTime
           :datetime="annotation.date"
-          locale="it-IT"
+          locale="en-GB"
           day="numeric"
           month="short"
           year="numeric"
-          class="opacity-50 sm:pl-12 text-sm" />
+          class="opacity-50 text-sm" />
 
         <div class="flex">
           <button
-            class="btn btn-ghost btn-square opacity-50 sm:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
+            class="btn btn-ghost btn-square opacity-50 pointer-fine:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
             @click="copyAnnotation">
             <div class="tooltip" :data-tip="copied ? 'Copied!' : 'Copy'">
               <span class="sr-only">Copy</span>
@@ -39,7 +38,7 @@
             </div>
           </button>
           <button
-            class="btn btn-ghost btn-square opacity-50 sm:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
+            class="btn btn-ghost btn-square opacity-50 pointer-fine:opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity"
             @click="tweetAnnotation">
             <div class="tooltip" data-tip="Tweet">
               <span class="sr-only">Tweet</span>
@@ -51,7 +50,7 @@
             :class="
               favorite
                 ? 'text-warning'
-                : 'opacity-50 sm:opacity-0 group-hover:opacity-100 focus-visible:opacity-100'
+                : 'opacity-50 pointer-fine:opacity-0 group-hover:opacity-100 focus-visible:opacity-100'
             "
             :aria-pressed="favorite"
             @click="toggleFavorite(annotation, book)">

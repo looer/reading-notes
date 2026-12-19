@@ -1,12 +1,20 @@
 <!-- pages/book/[id].vue -->
 <template>
   <div v-if="book" class="max-w-4xl mx-auto">
-    <header class="mb-10 sm:mb-20">
-      <h1 class="text-2xl sm:text-3xl font-bold mb-2 text-center font-serif">
+    <header class="mb-8 sm:mb-12 text-center">
+      <h1 ref="heading" class="text-2xl sm:text-3xl font-bold mb-2 font-serif text-balance">
         {{ book.title }}
       </h1>
-      <p class="text-lg sm:text-xl opacity-75 text-center">
-        by {{ book.author }}
+      <p class="text-lg sm:text-xl opacity-75">by {{ book.author }}</p>
+      <p v-if="lastNote" class="text-sm opacity-60 mt-3">
+        {{ book.annotations.length }}
+        {{ book.annotations.length === 1 ? "note" : "notes" }}, the last on
+        <NuxtTime
+          :datetime="lastNote.date"
+          locale="en-GB"
+          day="numeric"
+          month="short"
+          year="numeric" />
       </p>
     </header>
 
@@ -16,7 +24,7 @@
         :key="annotation.identifier"
         :annotation="annotation"
         :book="book"
-        :highlighted="route.hash === `#${annotation.identifier}`" />
+        :highlighted="mounted && route.hash === `#${annotation.identifier}`" />
     </div>
 
     <div class="flex justify-center mt-12 sm:mt-20">
@@ -104,6 +112,11 @@ const nextBook = computed(() =>
 
 const { goToRandomNote } = useRandomNavigation()
 
+const lastNote = computed(() => book.value?.annotations.at(-1))
+
+const heading = ref<HTMLElement>()
+useObservePageHeading(heading)
+
 // Center the highlighted note: on first load and when the hash changes on the same page
 const scrollToHash = () => {
   if (!route.hash) return
@@ -115,6 +128,11 @@ const scrollToHash = () => {
     element?.scrollIntoView({ behavior: "smooth", block: "center" })
   })
 }
-onMounted(scrollToHash)
+// The server never sees the #hash: highlight only in the browser, after hydration
+const mounted = ref(false)
+onMounted(() => {
+  mounted.value = true
+  scrollToHash()
+})
 watch(() => route.hash, scrollToHash)
 </script>

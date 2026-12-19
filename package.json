@@ -12,6 +12,7 @@
     "import": "node --env-file-if-exists=.env scripts/import-kobo.js"
   },
   "dependencies": {
+    "@fontsource-variable/literata": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "@vueuse/core": "^15.1.0",
     "nuxt": "^4.7.1",

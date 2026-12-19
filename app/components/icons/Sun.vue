@@ -1,6 +1,6 @@
 <template>
   <svg
-    class="swap-off h-10 w-10 fill-current"
+    class="swap-off size-5 fill-current"
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 24 24"
   >
