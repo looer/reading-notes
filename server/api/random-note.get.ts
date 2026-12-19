@@ -1,14 +1,11 @@
 import { getAllBooks } from '~/utils/parser';
-
-// Passages short enough to read at a glance on the home page
-const MIN_LENGTH = 40;
-const MAX_LENGTH = 420;
+import { isPassage } from '~/utils/passage';
 
 export default defineEventHandler(async () => {
     const books = await getAllBooks();
     const candidates = books.flatMap(book =>
         book.annotations
-            .filter(a => a.text.trim().length >= MIN_LENGTH && a.text.trim().length <= MAX_LENGTH)
+            .filter(a => isPassage(a.text))
             .map(annotation => ({ book, annotation }))
     );
     const pick = candidates[Math.floor(Math.random() * candidates.length)];
